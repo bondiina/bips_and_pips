@@ -4,121 +4,81 @@
 
 ### AP/AR / spend / close / finance ops
 
-- **BILL** · Regulatory: [DWP confirms £0 BBC TV licence bill for state pensioners over 75](https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlZmR0Z2Y3dOcVpNTzJIaVBXd3RrcjRMRVo5bjJHYS1uR0RvejFwYi0zQnd4S1N0VlVPblVZS0RGdHA3NUdZdFNVTHZFT0lITUZBQ3lzcWt5ZzRWbXVES0NlUTBKbkFNMjkyYWtCV2dvSURtUGUyMkJNZ2VPNkFEQ1l6VU3SAYoBQVVfeXFMTkdNRmpPbUJfOTNmNWtaQ3pBQThZQWpub2N2MmFQbTdHckhGQlNSbTZLYlRDQ3Q0cm5QNnFlREFORU1TMmN1VElXeDcxSXVkWlhDd1lmNUQ0Q0hSYjZCUFhqelhsZ3lFSDVmVEtQM1VaQndTRTVVcUU3Zy0yWWRzNVVPdG5CQVBDamdR?oc=5)
-
-## Accounting / Tax / ERP
-
-### Accounting / ERP / tax compliance
-
-- **Avalara** · Leadership: [Avalara Appoints Itai Jeczmien as Chief Product Officer to Accelerate Customer Value](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0pER2t4U2FzMzN4VU0xLS1hTVA1U0NLZWxyeUxVRFNteTVGNGRfdi1Hc2xRMkEyem5FTFJiQ3R1SmoyXzBzSjh6R2Fmem50RUtxUkZZS3k5SVFlWTNsNm9qZHc4SFIzdTg5d0VhVmpnaUhRV3p3elFlaUVjOVZwbzU4cDE4eDEzUXM3Mm9FbDY1MV9oUjBTWkFVNDR2Q2N2SE9RZGNEYUZudFEwSUJNdE4xS1IteGRDNkxNd1BxSnY2UQ?oc=5)
-- **FreshBooks** · Regulatory: [FreshBooks takes accounting platform offline after security threat](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczZSMlZNa05DRmx1X1J3OU5lNkNINHNpR1BKT3RTQkNqbkdfZ2RVRE5maUJreHZIM1c4emIwQXE3QTF6SlJQSVVZUEExRWU3NmZBSVZnYWtOaEhIZnhfZTJUcU0yWlpyNjVLTE1BQno0LU5GejRiUHVkaFJfTGowNlEtNmlkNlpOdmhBcWpPMmV1UWdZUXNDenNOa2NFR0x4Y2RsV29MaUgtbFNXbXktRERfYnM?oc=5)
-
-## Banking / Core Banking / BaaS Gap
-
-### Core banking / digital banking / sponsor banking
-
-- **Increase** · Funding: [ND Legislature should increase funding for public schools](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFRLd3JTMXhyb2RrSTNoTkx3TG81Z00yQlNWM2RVTTFuTFVWeXh6OXBYeTFOZkI2Njl4eTZHclBRMThFSHRacU56ZlNKTnpmVUZBWTRhbk12cF9aUUpGb29EV1B6Q1hFbW9FS0FYUFo0WXc0RTY0Ymg3dTgtNmVwa0hQTE1FSVBhYVlQQXlxWjlFd2QyWHl2aVFRbnR0azBFZ1lMVQ?oc=5)
-
-## Banking Infrastructure / BaaS
-
-### Core banking / BaaS / sponsor banking
-
-- **Unit** · M&A: [Beyond Customer Acquisition: Why Retention and Unit Economics Matter for Business Growth](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQmRtTmlIczVhaHFlcjAxY0EzZmx6V1RQZWVTUjlFOXE2WlJqZmU3a2s4OTlFbk9TMmN6a0JpcjJwWU5WbWJVeVVHR0lnWDZQNGlPU054Q2FtMy0xM2xSbzVnc2N5OE9sMmI3dnRnLWNCb240QVp2eWJPUUwwUmoxUjc0WG14MTl1WlZqemZYVzU4U3FKVFVtVGF3ZHdmU3VqeU1GZHF3TWt4VC1NM0JWRDdKYlNyS2QteVJSeWt0U0tJbFU?oc=5)
+- **AppZen** · Regulatory: [AI Card Audit goes Real-Time as Mastercard Widens AppZen Deal](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZU03YmxqRHBBQmdabm9nZV9LcllLOVpPWlpDSTVqc2dWQnNRS3pQRS1hbWhLSmo1elJ5V3hUNEFQYXNqQS1ydXdlZnA2ZF9aYjlnMU5Cd3lNQm1lV3gySVcxVXF5UU5oTHZZbkpWanM5ZXZ2VlR2NlZEQzBpNjV3XzFabVp6aV9KaHBHVjdXenE4bjI2VTRrQUs4aHBlWV9B?oc=5)
+- **Ramp** · Funding: [Ramp in funding talks at valuation of up to $75 billion, Bloomberg reports](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmRGEzTXQ4b3JIOWFOVmgxckxFeWhELXc2SVN5TWhLR0JJV3h3YTZsNHRKblB0ZHlHc3BpMldPNTM2bFhqOWp6MHh5TGdxRXpSMmc?oc=5)
 
 ## Capital Markets Technology
 
 ### Market data / trading / execution infrastructure
 
-- **ICE** · M&A: [ICE Completes Acquisition of MarketAxess for $167 per Share](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEY4Sjd5SEx5RHlHRlR1a2VoTVVZRjNyTzZnamRSX3VZREZIdVdLMGl1ZDA0RE4zcDIweXQwaTl4MUZZUlBFdC0xTlJIQ0F5V0F3SVZxLXNrM01idmFoeUJvVndvaDlkc3c2WEQ3elFCSURna2czXy04dzdnQXJVTWJJVGp5ay1hUk51Vm1nUQ?oc=5)
-- **ICE** · Regulatory: [ICE: Intercontinental Exchange Inc. filed SEC Form 8-K: Completion...](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFhISlMtRDZuSUZLUWZDMEptXzRKUlVkaTcybHo0S1hCM3BhUEtHSnd3MFBCb0l5SlJMLUNSMTlncGoxRVBoS1JvRzVsZ3RkNlJTR0dnNi1ISFRpQnhzRXNZX01zM21HSm56LUhvRnVHa05ETWxvdV9HNWFuLXo4dVhwRGUwbk5zQ292VVZUVGxvVjM5a3BuSGRzQnZYQndKZ2hyWTMyOGRtQlhBdkZwWUZiOUdsdW9B?oc=5)
-- **MarketAxess** · M&A: [ICE Completes Acquisition of MarketAxess, Aiming for Cost Cuts, Buybacks and EPS Lift](https://news.google.com/rss/articles/CBMikgFBVV95cUxPV09mYXp6T2tvMGRQOUM1VVZyeUd0QS1BczlYLUZPZDVSVWFUUWE4UmVzTVVodldxeUQ4QktPdmI3eUU4aWg2ZnpaWGpNUHhhUHdDODVIQXZtTjZmWHA3T3F6THpEUVpQMGh3aEF1bmIwRUJVSERNbEJEOHRHZGg4Z0o0NTRncmlUcDBtblVlVmJ0UQ?oc=5)
-- **MarketAxess** · M&A: [Intercontinental Exchange Completes MarketAxess Acquisition for $167 Per Share](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZm1wRVQyTTlnT2RSTXhrRVNiRmtLS1JSbFlFeV9xRHdqUWpwVjRoSVl5aUY4a3B2bmNQZnJNRXJ0SGpJelp2SVQxejBQenUzZXV3bkpTeEJwZnliazVVZTNQZUZrU3NTbnlFczR5NklES041ZGtzTThkTjlGbGhDai1aemlnbC1uVGpDc3BqLTlCb0dyWUJUM1c4WlpTWE9JS0syRHY5bkd5SWcyT1k1LTJnS2Jxdm5aVG1UMzktbS1tSGQ5ejg1Xw?oc=5)
-- **Nasdaq** · Company update: [MultiSensor AI Holdings, Inc. Announces Board Approval of Share Repurchase Program](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlRKX2dETGJQT3JwYjhUV3Y4TE80TUI3RGpKWlRRWV94OTNJNlFPc3lFc0lKM21GS0FKZkcwNGlTUXBEcEE1ak9XNkp5bWllUVdCc051SVlsYUMtMWNwNjVGb3ZvMDhKSnBnQkZlcTl6NUk5UWxhYjJLSFpTTXhXY3lETnd6V3doTG5nRkY2RldweGIxUC1Rc0Rickg2RXJKVWtHVlNLa1JNMDlvN2c?oc=5)
-
-## Consumer Finance / Financial Wellness
-
-### Financial wellness / EWA / budgeting
-
-- **Origin** · Funding: [Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVlaME45OEhHSVNoWGRhNF9BU3Y4NndvSHpSNWxja0N0THNSU1pqMW9JR280SE5fRlhuX19nbm4tYWtuVG5GVWJZWE1Ed2JCU2xVQ0x4dGEzME5XZWJLNFgxNE9NR1MtM2UyUm56V3lGZFN5S1NKaW9WVl9ubm9nMkxGWFk?oc=5)
+- **ICE** · Company update: [Stephen Miller Served in Renee Good Lawsuit. Could He Be Held Personally Liable for ICE Shooting?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjZyUlVyUHZ0aDIxM2g2amdkQlNTT3RUeTc1R1lUSV9GNFBEVEplclExUnlfN2Z1b25wc2NsRVJCckdZeWpQRjUzR0pxUGxWeThFWkx5NGdyN1JWa3RPcHhQWXhRNy1CQ29vLWh6MFI0bExZWUpoTGQzRjFpOFhOSWp2YnhOWERZRFNtYnVuVjk1TTBab0J0M0ZreFZnSk00MmNzSENPYw?oc=5)
 
 ## Crypto / Blockchain / Digital Assets
 
 ### Exchanges / stablecoins / custody / blockchain infrastructure
 
-- **Copper** · Leadership: [VIZSLA COPPER APPOINTS KEITH BODNARCHUK AS PRESIDENT AND CEO AND PETER MERCER AS COO](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3ZNNXVteGpLWmI3R0NLdDZnT3FyNlMyd2FjWlZZWFBIY0dZYS13RkFBdE4yOEh1U1NTYWdGUHA0dEVJTG5LUGl3d2xmYkRWZTFNRExzckhaYnVwd0RIUHZDV0RxZXNieER1TXlaYlQxZ2JicEwzVFpxbWVQc1NxaDRLRUFoaVRvdUE2dEZnOEl6Zw?oc=5)
-
-## Digital Banking / Neobanks
-
-### Consumer neobanks & digital banks
-
-- **Cash App** · Company update: [Bella Shmurda, Zlatan ‘Cash App’ song mentioned in US money laundering probe](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTZGQ2U5TDcyYWdkLVo1cFhLLURzWnlnQ3VMTEZMa2ZnV280Wk44d2k0Z1ZvX3lFaW1PdUQ5Vm1HZ1BscUYyYjU4bDgxZVFhVHVGUXhFNEp0VG5Oa1V4c2lkZnBHazBzZjlzQkstaVVROFlhSDF1UGZ6TTJ2UzJKa1ZtX3RjWmdiLWNZX0RyQUl1c0JVTXpQbmNR?oc=5)
+- **Circle** · Product release: [Circle launches PQ Registry to link wallet addresses to post-quantum keys](https://news.google.com/rss/articles/CBMickFVX3lxTE91akJmZjlIZEdodklwOWMyTGctRm9QYzlJY2JYajRxWVBvUUs5WGJIZDA4VHFJNjlmcDl5MDVYeVlMYzBpSVZkeHlKeFRsWmh4OEZsN0wzXzFLc3FMQ3VHcE9EaDNoSmtsY1FJeEJ6VlFZdw?oc=5)
+- **Copper** · Leadership: [Osiris Copper Appoints Sam Sumer to the Board](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLW0yRzZCMnZKOXNUZDhKcklERkJfdnFaLWhvOWdSVWN3U0NGREJ3MkR0YzA0eGk1aDJYN2U2VFlBRUJYV2RhOHhDb29kVW9WbVpUbHE2N29hMmxVNFpQTWJWblhicEt2a0RXNFZlam9hRXpxY3JRZ1hxV0Z3VzBIX0VldVNzRUVWRU9j?oc=5)
+- **Tether** · Product release: [Tether Launches Open-Source AI Inference Engine QVAC Grid, 2.6× Faster Than Competitors](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVRqbENkX01hRjR0cEcwYlIzcVhtdUJ2VDJBaEdsOXY2MElnNndtdkswRGt4UzdnNFVlNmdOaWlwemRJbEx6MTdzZGxuX1I1NzlYODktRkxDdExXLXRuMVQ4VS02aGozMmxSSXZWcjU5bFhsUUQ1aEN1dDNsM01CZ3VJeUQwVTdydHNkZ0xqQUZ4VjhRVXA2eTRFbEt0ci1tQ1dlRkdMNVgzQUUwcHhtclprLW5wQ0xCa0NlRXhvWkxJT0hOeXhNZl94TXRsTUJIemdPRzhvdmg5QQ?oc=5)
 
 ## Financial Data / Infrastructure
 
 ### Financial data / private markets / intelligence
 
-- **Morningstar** · Company update: ['I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right? Provided by Dow Jones 19 Dec 2026, 15:00:00](https://www.morningstar.com/news/marketwatch/20261219125/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-have-three-children-and-only-80000-in-cash-whos-right)
-- **Morningstar** · Regulatory: ['My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? Provided by Dow Jones 19 Dec 2026, 15:30:00](https://www.morningstar.com/news/marketwatch/20261219129/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-needs-2000-to-buy-his-kids-christmas-gifts-do-i-say-yes)
-- **Morningstar** · Company update: [Avengers: Doomsday Co-Director Joe Russo Visits Bahrain to Mark Release of the Film Featuring Scenes Shot in the Kingdom Provided by PR Newswire 19 Dec 2026, 15:47:00](https://www.morningstar.com/news/pr-newswire/20261219ln24542/avengers-doomsday-co-director-joe-russo-visits-bahrain-to-mark-release-of-the-film-featuring-scenes-shot-in-the-kingdom)
-- **Morningstar** · Company update: [Buy-now-pay-later is a 'slippery slope' for teens learning to use money Provided by Dow Jones 19 Dec 2026, 15:00:00](https://www.morningstar.com/news/marketwatch/20261219122/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money)
-- **Morningstar** · Company update: [CART Stock Alert: Halper Sadeh LLC is Investigating Whether Maplebear Inc. (d.b.a. Instacart) is Obtaining a Fair Price for its Shareholders Provided by Business Wire 19 Dec 2026, 18:51:00](https://www.morningstar.com/news/business-wire/20261219511727/cart-stock-alert-halper-sadeh-llc-is-investigating-whether-maplebear-inc-dba-instacart-is-obtaining-a-fair-price-for-its-shareholders)
-- **Morningstar** · Company update: [FLY REBEL FLY - GAME DAY ALERT: Ask for American Rebel Light Beer at Today's Eagles-Seahawks Game Provided by ACCESS Newswire 19 Dec 2026, 18:55:00](https://www.morningstar.com/news/accesswire/1556494msn/fly-rebel-fly-game-day-alert-ask-for-american-rebel-light-beer-at-todays-eagles-seahawks-game)
-- **Morningstar** · Company update: [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? Provided by Dow Jones 19 Dec 2026, 15:00:00](https://www.morningstar.com/news/marketwatch/20261219123/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-justify-splurging-on-business-class-travel)
-- **Morningstar** · Regulatory: [IT and Cybersecurity for New York Accounting Firms: Why Holiday and Year-End Risk Peaks Where Firms Cannot See It Provided by ACCESS Newswire 19 Dec 2026, 16:40:00](https://www.morningstar.com/news/accesswire/1556479msn/it-and-cybersecurity-for-new-york-accounting-firms-why-holiday-and-year-end-risk-peaks-where-firms-cannot-see-it)
-- **Morningstar** · Company update: [MKC Stock Alert: Halper Sadeh LLC is Investigating Whether McCormick & Company, Incorporated is Obtaining a Fair Deal for its Shareholders Provided by Business Wire 19 Dec 2026, 17:45:00](https://www.morningstar.com/news/business-wire/20261219747179/mkc-stock-alert-halper-sadeh-llc-is-investigating-whether-mccormick-company-incorporated-is-obtaining-a-fair-deal-for-its-shareholders)
-- **Morningstar** · M&A: [New to The Street Show #785 Premieres Tonight on Bloomberg Television with Roadzen, The Metals Company, T-REX Acquisition Corp. and SyncMeon Provided by ACCESS Newswire 19 Dec 2026, 16:50:00](https://www.morningstar.com/news/accesswire/1556480msn/new-to-the-street-show-785-premieres-tonight-on-bloomberg-television-with-roadzen-the-metals-company-t-rex-acquisition-corp-and-syncmeon)
-- **Morningstar** · Company update: [Rezolve Ai Sets Out Five-Point Plan for Profitable Growth in 2027 Provided by GlobeNewswire 19 Dec 2026, 17:34:34](https://www.morningstar.com/news/globe-newswire/9899415/rezolve-ai-sets-out-five-point-plan-for-profitable-growth-in-2027)
-- **Morningstar** · Regulatory: [Rosen Law Firm Encourages Amdocs Limited Investors to Inquire About Securities Class Action Investigation - DOX Provided by PR Newswire 19 Dec 2026, 15:47:00](https://www.morningstar.com/news/pr-newswire/20261219dc24508/rosen-law-firm-encourages-amdocs-limited-investors-to-inquire-about-securities-class-action-investigation-dox)
-- **Morningstar** · Regulatory: [Rosen Law Firm Encourages LKQ Corporation Investors to Inquire About Securities Class Action Investigation - LKQ Provided by PR Newswire 19 Dec 2026, 16:19:00](https://www.morningstar.com/news/pr-newswire/20261219dc24511/rosen-law-firm-encourages-lkq-corporation-investors-to-inquire-about-securities-class-action-investigation-lkq)
-- **Morningstar** · Regulatory: [Rosen Law Firm Encourages Xerox Holdings Corporation Investors to Inquire About Securities Class Action Investigation - XRX Provided by PR Newswire 19 Dec 2026, 18:02:00](https://www.morningstar.com/news/pr-newswire/20261219dc24510/rosen-law-firm-encourages-xerox-holdings-corporation-investors-to-inquire-about-securities-class-action-investigation-xrx)
-- **Morningstar** · Company update: [ServiceNow, Inc. (NOW) Investors with Substantial Losses Have Opportunity to Lead Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP Provided by PR Newswire 19 Dec 2026, 15:19:00](https://www.morningstar.com/news/pr-newswire/20261219dc24448/servicenow-inc-now-investors-with-substantial-losses-have-opportunity-to-lead-class-action-lawsuit-kessler-topaz-meltzer-check-llp)
-- **Morningstar** · Regulatory: [Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning. Provided by Dow Jones 19 Dec 2026, 15:13:00](https://www.morningstar.com/news/marketwatch/20261219128/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning)
+- **Morningstar** · Regulatory: ['My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? Provided by Dow Jones 19 Dec 2026, 20:30:00](https://www.morningstar.com/news/marketwatch/20261219142/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-needs-2000-to-buy-his-kids-christmas-gifts-do-i-say-yes)
+- **Morningstar** · Regulatory: ['My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? Provided by Dow Jones 19 Dec 2026, 22:00:00](https://www.morningstar.com/news/marketwatch/20261219149/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-needs-2000-to-buy-his-kids-christmas-gifts-do-i-say-yes)
+- **Morningstar** · Company update: ['This keeps me awake at night': Could rogue AI agents empty my bank account and life savings? Provided by Dow Jones 19 Dec 2026, 21:30:00](https://www.morningstar.com/news/marketwatch/20261219145/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings)
+- **Morningstar** · Company update: [/C O R R E C T I O N - Atlantic.Net/ Provided by PR Newswire 19 Dec 2026, 21:43:00](https://www.morningstar.com/news/pr-newswire/20261218cl24473/c-o-r-r-e-c-t-i-o-n-atlanticnet)
+- **Morningstar** · Company update: [BILL Stock Alert: Halper Sadeh LLC is Investigating Whether BILL Holdings, Inc. is Obtaining a Fair Price for its Shareholders Provided by Business Wire 19 Dec 2026, 19:06:00](https://www.morningstar.com/news/business-wire/20261219934277/bill-stock-alert-halper-sadeh-llc-is-investigating-whether-bill-holdings-inc-is-obtaining-a-fair-price-for-its-shareholders)
+- **Morningstar** · Company update: [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? Provided by Dow Jones 19 Dec 2026, 20:15:00](https://www.morningstar.com/news/marketwatch/20261219140/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-justify-splurging-on-business-class-travel)
+- **Morningstar** · Company update: [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? Provided by Dow Jones 19 Dec 2026, 19:31:00](https://www.morningstar.com/news/marketwatch/20261219134/my-brother-is-broke-my-parents-are-selling-him-their-850000-house-at-a-discount-am-i-selfish-to-object)
+- **Morningstar** · Company update: [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? Provided by Dow Jones 19 Dec 2026, 22:00:00](https://www.morningstar.com/news/marketwatch/20261219147/my-brother-is-broke-my-parents-are-selling-him-their-850000-house-at-a-discount-am-i-selfish-to-object)
+- **Morningstar** · Company update: [My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it's mine. Provided by Dow Jones 19 Dec 2026, 20:00:00](https://www.morningstar.com/news/marketwatch/20261219137/my-late-mother-promised-me-her-20000-jewelry-collection-10-years-ago-now-my-sister-wants-proof-its-mine)
+- **Morningstar** · M&A: [Voluntary public purchase offer by SMOT Acquisition GmbH to the shareholders of Steyr Motors AG – Minimum Acceptance Threshold reached Provided by GlobeNewswire 19 Dec 2026, 22:02:33](https://www.morningstar.com/news/globe-newswire/9899429/voluntary-public-purchase-offer-by-smot-acquisition-gmbh-to-the-shareholders-of-steyr-motors-ag-minimum-acceptance-threshold-reached)
+- **Morningstar** · Regulatory: [Why cybersecurity stocks are a 'contra-AI trade' built to win in almost any scenario, according to BofA Provided by Dow Jones 19 Dec 2026, 19:31:00](https://www.morningstar.com/news/marketwatch/20261219135/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa)
+- **Morningstar** · Company update: [organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk Provided by PR Newswire 19 Dec 2026, 21:26:00](https://www.morningstar.com/news/pr-newswire/20261219da24552/organicgirl-recalls-limited-quantity-of-16-ounce-baby-spring-mix-due-to-possible-health-risk)
 
 ## Identity / KYC
 
 ### Identity verification / KYB
 
-- **AU10TIX** · Company update: [Coinbase Cuts Ties With AU10TIX After a Customer Data Breach](https://news.google.com/rss/articles/CBMinwFBVV95cUxONFNtbTliRFJRQW4yRDRmMU05UXNGVGwxa0ItaEVsVGs3X1ZSS0gtS09HZGk3NVhHTm1LbVNYVGNDTVZGMEJuVFRlR1JUM3NJc0paYVNNdkdSNUpoNHpoZjM4LWkzSzljRGlyR2JmeGRERV96aXdsNlBpa19TZkpXWElYZGZENHVTaXRwcTBURjZwN081ci1oUnlnOWQzWTDSAawBQVVfeXFMTUI3NTNNQ3FSV29BQmxONFlET3k1VmVHMUU4NEU2eEhLS0FCSjU2MVE5RXBVOXp3blJaUWZwbm5HYTJKYVBpa01XbDlyOGtYcExHeUFqcS1fTTZKWERMNUdXMmo5X09ocVhYUjNObk5Cb1F6Sk9OSHpRVldIWWFQeHJxZDBvQ0EybFlQUUg3SlRhWkVVTDBIMDFKN2Ztc2pfMlpkV1pXZnZBMWw2MA?oc=5)
-- **AU10TIX** · Company update: [Coinbase Cuts Ties with AU10TIX After Vendor Breach](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFkxcjRqRVJ4WDhyb3RDWnpIREk0bDFhLTllX0Z4N01jNTFJWG9EaXhaSUNvQ1NZdmY1RDNZZWphV1k4TVFMSUs5b3MzQWVnZmZJSlp5X2pWUmpEVXJvUlkwTk0wcU9Jb2d4WktsbmY3T0hCRTJTY3paQk56bnRyb1B3b2hSUQ?oc=5)
-- **AU10TIX** · Company update: [Coinbase Data Breach: What Did Au10tix Expose About User IDs?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pejRSN0Juc1FBWmVzTWdaWTZjQWpZMm1KOVdISVkyaWdCNlFJRzA1S3dxd3MyV3hETzlFREI4LV8yWXBaS2JOckZsOTNuMUpyczREOE5tTWNkb0FuUE1kZ004dzJ5ZWZ0MFJPTVlLRFllUVIyT3UyQlZB?oc=5)
-- **AU10TIX** · Partnership: [Coinbase Ends AU10TIX Partnership After Vendor Breach Exposes Customer Data](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHdib2RHaGx0VlRCdldwc2NDNHRoSmVHUmdtSWhFcGVwV285bVlTTFdZcGhzTU44ZHRoQVpqS1ZsYlBWcEFUWUxnVUNZZjdpMnE5a0lDVHBjWkkzb0VlbEZOSW1KcUQwVTBiQkVxUV8yNUZGT01jOFd6cXhiTUlRWGhjOA?oc=5)
-
-## Indian Fintech
-
-### India payments / banking / fintech
-
-- **Fi** · Product release: [Lufthansa Group Starlink Wi-Fi launches on long-haul flights](https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2NVeS1LR1h2TVRmdkw1eV9hM21jVWpIY0NWT3lyaUd6XzRlTFhwQ1lmZGFtazVaTzVyQ1AzZkVNZkwyQkRqcU9YT0o3Y2ZIRHlDM3ZRcXFFd0ZLR3J4aG1YNTljRThNQnRnbGI2NFZfSm9CMFkxclBZS1g3WV9nTWs4Y2Q5RXB2VW8xZmlXcw?oc=5)
-
-## InsurTech
-
-### Digital insurance / underwriting / distribution
-
-- **Clark** · Company update: [The Berkshire Eagle Events - CASHEESH 500, co-curated by Lauren Clark & Geoffrey Young at Lauren Clark Fine Art](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkREZ0s0SjFYNG5faFRMSE94aG55VmRTNXRXQzItS1JhczYyYjNSY0V2NVN0dlo3cmJadWo2THpiVXI1LTVVYk4wTDZxbDBjMGkySW9Va1BCdXZFZzRrcWRWRXM1Q0Vxa2ppcjdzdTNvVVFab2JCa05GYkR6c21xeWdUa21TTU1WUGpUajExQlhCMGNqbmVSbXdRWDJ0QThveXZxYW9oanY4N3NYTjZWWVI1c3A0LUxFcmcwSlVmSnY2Y2V2VVRVWGoteFRvLTdEdS1IN3ZTNXFEZFVYWkJ1MVVRX0FiZ1RxeVBXQlJR?oc=5)
-
-## Insurance Distribution / Comparison
-
-### Insurance marketplaces / comparison / embedded insurance
-
-- **Jerry** · Product release: [Ben & Jerry’s launches Cookie Dough ice cream stick](https://news.google.com/rss/articles/CBMic0FVX3lxTFBJTkxUbFZ3ZnkwMGw3WWhwMnlMa1FfNmZHVVh2SnlYUlh0RnRpTlZQQXN0eDJHRWdfWnZLcy0zUEdfME1fUWZkcWVCeDV1U2gyWEFhRm1fcXIxb2dxTDlYcGpNNjFsQkFXWG1vOWtPVXdyOTA?oc=5)
-- **Jerry** · Leadership: [EvoChip Appoints Jerry Conrad Non-Executive Chairman As AltiCore Reaches Commercial Launch](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkRyNFVpbEVic3JGcUJESlljckh2TjhGV0JueFRRN0dZbVUxT2NwLVFtN0dxekhQdVltOGNxWDA0RVg4Z0pFMDNYcV82OVRVaEN3SmFuRzVVX0VwTzY5aGZJcjhYX1ItYnNXWlk4V2l1NFpjbFc2bENZY1RTck41Zlc2OUtYT0JrblJqRll6UmJyN2lTR2lUYm1hNXVaYjQ2d0pRdXI5NGpZaWVRMnRZ?oc=5)
+- **AU10TIX** · Company update: [Coinbase Cuts Ties With AU10TIX After Identity Verification Data Breach](https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjduOGt6TXhVUWh3VWRQT09ESExBR0c4ZE11UmV3R2pPX0VDM3JQVEZJWEp0Xzh1b2UwYnJkdXhZNGpFRUpZZ2Q1V2xScWlibTUwQ2NOX0ltWEU4VUZKSVozX1lQTUhmbDJCYVJFS2Frc0F0VXd3QUZSdWpqMk52Qkw1ZXJ0TVNON0xYeFREZ0FWTnNRUUg3WFdla09obzhNVWJVSlZCUTZNNlFFNXlpN3JNS3lGZHJ4QjhhanZDakQ4dElta0dOdDdaeEFxZw?oc=5)
+- **AU10TIX** · Company update: [Coinbase cuts ties with AU10TIX after vendor breach exposed customer data](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2QkkwZjlzU01KU3o2WldGT0pRb0NSUnVrVTJOYy1JRzlzblVhTWdFSjkxTDBuN2ppbm1HYVRqUDVRWDF4NkJaREkyTWFNeVc2dzhsalhoMUZFUQ?oc=5)
 
 ## Investment / Brokerage
 
 ### Retail & institutional brokerage
 
-- **Gemini** · Product release: [Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPam9LTlZWMHFPRlZZMGhxNWJiWk8wdExqZVBrZ0JfZk1nWmVJUUUyTEl0MGJFZkEtNk9ubW5jNnVUcnJqVUhYUXBOaXktcVRYSU9SdDczZy1SWFkyNW9udHBWNHp3eFV0MFRqclIzMjVYWjg3UHRFNnlnREYzd211bGxhM01pTFNqckxjdk8yMEJlLVV0VXg2VnZTX1FRMFRielBZM2d3N2hhakxUMTlObGhRVkpTRWVkVWd5YnJ0NTZYeFpnZkhDMlJyWVhGZ0Y2QUdjVXBLRlRmYnFQRlU5MUVwcnZkTTRQejJoZnlZTQ?oc=5)
-- **Gemini** · Product release: [Google launches Gemini Helium for coding, high-volume tasks](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTFFcjJxMWpPX2U0X3htNEs3bVJxeXRqRFBUcmdHRjFOZGNpSTRtTTZMYS04UXRscmd2N2wzU09ZX3VoQm1NeHRrNm5LZU1UWTVJRVdjR3lQSDlPQ3NEZEI5aEVtakFFZnZvVHprRVpfU0lEUEVtWFl6eFFnRHFIR2hRRHlDeG1tVUEwRkF3?oc=5)
-- **Gemini** · Product release: [Google launches Gemini Helium, a leaner model alongside Hydrogen](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xcDRyMWd0b0pKRDlZNk16aUpid2lrRWczXzRsdzJjNFVOd2ZFZzJ1YnEwTG14b0w5RUN6bU5IdXVQM3FQazBNVGxHUzZiTmRUNlM5SWliN1YzR1N6U09CbFprOWRQYXlFMlFIQlRpVWc?oc=5)
+- **Coinbase** · Company update: [Coinbase Customers Affected by Data Breach: Why the Crypto Exchange Dropped Au10tix](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0NIQ1dRUTJ2Q1EteUMwZFJSLVFoT001MUZ2WXlHMWlJQXYxcTNpZDdiUEZtWDFQZjc5QmVSYlRUYTZILUo1eUp4TmRKelR5ZXdRZUtnLWZOM1lLeWpJVEdlWVNjbmhLS1RiY0xSZGJ0Qkd3RDVHN05SdlF2UG1oQzNSWQ?oc=5)
+- **Gemini** · Product release: [Gemini Live Duplex 1 Launches](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5)
+- **Gemini** · Product release: [Google Launches Gemini Titanium to Outsmart Cybercriminals](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2lpekUwMVpNYXRPTWRuMGlQQ2p1dF9QUDJ1TnpzNkpwUkhxYkpDMUYyQ0pOc2RDV1M2amtvOFBraVlKUEhWTloyQ0FiSlZCYVU2TzBKS0NhNnRKYWxaOGd1WXE2d3dzX1hSVVVzRWdDRlpPQXBRNXV6UnltSTZCRmVUQVFXYkNhNEN4QXNlaW1HRlY4UlgwYUhkb2M?oc=5)
 
-## Lending & Credit
+## Payments Infrastructure / Merchant Commerce
 
-### Digital lending / SME & consumer credit
+### Networks / acquiring / POS / orchestration
 
-- **Branch** · Product release: [MINNEAPOLIMEDIA NEWS | Minnesota Judicial Branch Launches Review Following Reprimand of Bemidji Judge as Leech Lake Band Calls for His Removal](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUtTRV9EQ3B4Yi16MFVSVC1yVXFDUndORU03elRsMmZFQTJraFpWeDVlN09sQkdNWVFEUGhMQy1JLVVCdGk2cG1WbTAwblNZRnpraHFQay1NWUNZX2tWbXZ4b1VoMHNjVmtJZEpJSHBhbk96V2g4TXgtZUxmbUZlSzRRWWFsYWcxejI3YmM5dl9HdFZqSGhhcHRTa2F2SU84SFFoS1M5UnVpWUtFTTBPU2FnMk41a2c0SkVTVUdKQTU2WFMwV1pqN0U3U3U?oc=5)
-- **Klarna** · Product release: [Klarna Launches “Earn Like a Max Member” With up to 4x Cashback on December 17](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVBtOTRsLXBuaFJwRG0yenpvT21IZnR5RTI4YmdzSURJZmJxN2V1OVgwU041X1lkbC05Z2MwTnpHcEdNN1ZUZkt2WFJBeWsxOVF3NHNRclJaMUV3N1lWTXpuVGJ4SGFxaU1xUkNsendOWmtpRnE5VkdDZnlqOU5jd0xLeUlxWkFGbkpwMlZRZG02U1FRRTFaSVZGZk1WVklEdmhLd1BScG44Um5GOUdBdkltcEo1ZFZFQk1rN2gzU0h0aXRuRUlhVkFvM2NacHRvX3h5d0VJSkZiSXJHalFfYk1vSlo?oc=5)
+- **American Express** · Partnership: [American Express and Fiserv expand partnership with new card and payments deals](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVG94SFRBWVd2UUVMS3Rzd3lGeVZUcHI0LUMtcXFXUGtYMlNERWNBSFIxalJUZjhOX1JOeklOcjEybGdVM1VueldFOHBqUjA1QlVoX0dvNXkxNUVVQ0RLZFkzQlItWXlVS21rV1JnRDd1YVE5UFYyNGdaWGVDU0FwbDhJT0taaUkyNjFVVmJQR1cxNWdnUWlzU1Z5aTJtRmFqTERYb1J5SkxFLVdoS0x4R3BBSVVYenJFZnA3SGEzRlNoUzR1U05IZ1JkVzRxS0d0SUc0UGg5NA?oc=5)
 
-## Vertical / Industry-Specific Fintech
+## RegTech / Compliance
 
-### Vertical embedded finance
+### AML / compliance / regulatory technology
 
-- **Balance** · Company update: [Sixthfin Balance Sheet Review Software Moves Exception Investigation Before Sign-Off for US Large Groups, With Transaction-Level Drill-Down Across Multiple ERP Systems in 2027](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNU1ZiVks0OHUzZlprazRSZzVrejlLLXd6bGdmRFVuOE5aT0dEVWNQVHZMMl9pUzhsMGRRaVBwR2ZsYU91aUswTzYwOFE1SmVOOXF1QV9LbjJ0YzFfaGpud2VHSEZqMkRPbGNzX2treTJ2eUU0UTY5Qk5Yd1p2U05NUXFFbzZuRGx6bnVLbzM0QWRDZVhqUGJEOE16NDJqeDVBc0JlcDl3dUFqWG5XTFV6WkZVdnZhODZNZk1pdzhRWFY4amhfNWVpTjY4SXZNdFJyNU9tY01oRC1iZVl6MlJwblFBSE5USUJkMGx0Nmw1SDlqYndIU1ZHRW1tNUVqT2tHdWFBZ0Z2WWRKWVZHSjlHRFZyLWtIZVFzR2dGQjB5OEl3NHJvVlRnSzZSd1k2YlctaFZFbHkxanFRakUwbnoyVjBMczI1YjJYT192VDFOYU9lcHpvanlkNXNnaGQ4b281R1QxMA?oc=5)
+- **Hummingbird** · Product release: [Raleigh chef launches seafood company and new venue](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1FwQUYxbUhsRzY1WEpJV3Q2Y3VHZFY4d3hoal9XdVBOQTNfSlZMbVBUUTJ4TnU3Y0pIS3RpTXdiVkxMLXNpb3lZTjRKb3cyQUc5RlFsQ0MzTmdTcTk2NzFOeWpQV18wX1Bha0xNcUpWblhvdUpGUnBybzZ4NWRHNXlsTjIwQ1NPRUllTHdKZ01iYUpDNjFCZWRuUFZTMlk?oc=5)
+
+## Treasury / Cash Management
+
+### Treasury management / liquidity / programmable ledgers
+
+- **Oracle** · Expansion: [Oracle’s AI expansion gains momentum as UBS plays down delivery concerns](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2cwX2toN2FvMS12NnhuQkk3VU9fVWpGVVBzbWdTcXN4cjhoY3ZrNUdqSDhscGtxTFJ2dENoLWxkeEN6UFVZV2ltSUlYNFY0aFAyajRFV0JBUk45N3dBeWNBWTJzbUVLVi1JZnJJbWw5Y2JiMVNRRVg2QTRSRjByUUczMENYZFdmbjNBVXc4UnNORTd5bzRpNGF5eDlScHYwNERYUGhCdVFrdm0tejV5WmZDM204LTZRSnVkQlM4NTBiLTBOQUZYOVhrNlFzSjFNUnJUTV9BeUtNcnM?oc=5)
+
+## Wealth / Wealth Infrastructure
+
+### RIA / advisor / portfolio / alternatives infrastructure
+
+- **Arch** · Company update: [Trump wants to fund his arch with TikTok settlement money. Critics call it illegal](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG5ISWFPbHU2SzBYOUtTRi1TaE8zOVVhZGMyQUgxTTMtZjZBdEpDdHdRa2RGSkxLRm53S2tuajZKYUUtcHZxRE9SWDVrNERVa2ZaQi0wcWQ0VkhVWkR1aHEyX2JfbjhYQy1XS0xnZWE4Q09wRmhZcy1XSGJ1TWtGYWg1NU04a3ExRVUzY2FoYUZGaTlYOURHaDRLUjFVSjlvSUF5QlR3QUlIeDg3Z0RNUzh6UVE?oc=5)
+
+## WealthTech
+
+### Digital wealth / advisor platforms
+
+- **Public** · Funding: [Countries split over public and private funding for small nuclear reac…](https://news.google.com/rss/articles/CBMingFBVV95cUxONHQwWFNmZlBmZDNXVmhEOFVmZXhsMHdGUjI5MXFSNS0zbFBhaWtTS0loaG9VXzF1NTRISGFib3hPd19qTkxhb2ZtR0FjcGtUMVBkRlZZS2pBaGJxeE9JbjVYR3hkZHZoNXRYR3VYUEYtNjhBcUVOSmd4Wkxhc1ByVUxYSklfNEVBdDJfTmd1ZWx6RVgwc3VCWW91empGUQ?oc=5)
