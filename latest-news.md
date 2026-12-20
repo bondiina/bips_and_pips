@@ -1,129 +1,117 @@
 # New official company updates
 
-## Accounting / CFO / Finance Automation
+## Accounting / Tax / ERP
 
-### AP/AR / spend / close / finance ops
+### Accounting / ERP / tax compliance
 
-- **AppZen** · Company update: [Mastercard (NYSE:MA) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTDZhRFFDV1JETzl5UzFYd3M2cDUtSTBXVW0tMmpPYjhVR19wdmhLMW90d0hpR3NnOWJKc1RTNVQ5Sm1GRUlwWXYyRjg2ampldHJQZk82YnhDWnNLTFVnTXR1RkJZc043QUYycDlJUXk2MDVwWjRMRkg5UE9VSlJQbjBvbWJtMjQ?oc=5)
-
-## Banking Infrastructure / BaaS
-
-### Core banking / BaaS / sponsor banking
-
-- **ClearBank** · Expansion: [ClearBank’s API-Native Clearing Bank Model: White-Label Embedded Banking, EU Expansion, and the Future Role of Stablecoins](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRHRMWDlWSnlibG1IRldTVElRV2p1dEdEcFRsa3FOcU9Veld5THlLZklhT3ZEYVZidTdZVFhyTUJnY2RmWUZlQjNHX0xwd1dPV0piTExoQ3FVYWdpMG1uNzd3Tk8waEFLblN2MVZ2MzNWZTYwbkd1amFQVC1OQXJaN3pnTUZDTDZrcjRkSWhFckpCSUNIOHhCOTBrNVN0MENIVTNuSjNvSF9zb1ZkbEZFbVpfeEMwUmt0b18wWXNNRGlETEtZclBTejIxbEt5VUgyOGhHUngzSzdkV2thUmxXdmllLVl3eDJT?oc=5)
-- **Unit** · Funding: [Labor denies claims cyber crime unit is facing axe as funding row erupts](https://news.google.com/rss/articles/CBMi1wJBVV95cUxON1FoUGVYWU9zUTRwc3E2SVNSVUpjZ2NBclR1SkVITFlwREhOSGdJcmdHWEhFc2NGbFhfV1ZsbjdVRm1zOVFXLVBLVWk4ZFJuci1SOWY5dExlX2VudnpKLVZEdTIwMmxxVk5xSEUtQkFCbk9RM045QktPOHVxZFlPbGVwWmVVRl93Yk1GYmQwbGU0QzVqR0NmU0t2QzB4cEtHcWlDUXljQUVhdjhscjlNb21xaVRrai11UFdFWnV5eHZxTUZBdXBGaFNWY0hBZW01dkFTZXhvVHZ1QWtBeW1HcDgwdHAxcGJBZ0d4MkR0aWN4SVJWcFpxN3JvVEp0MU9ERzJ6NXd0bXAyNkpoWHdWSWh2bHR0R2s4ZjJCTm1rMEJsWFBEVGpiNTJLRTJRb2hjbFdsbno1YzNvRG01S1MtbFVQaHc2TDZyc1l5SlRib0gxTjdBVjVN0gHcAkFVX3lxTE9hVWVpbjgwODJYQ2pwRW5tQ1JYSV9KVWlTS0U5bUxZRWhPaTNNNWJzLU43QTFVVEJjQzhJalVCd1pLa2VUYUdWczdzQWFPVGlpMy1KQ04tYmVKb0VvQnhWNHJaVEhZTXhiUTcwOExDTHBQVktJZDFHaTVzYlNuUkl5WFJZWFZ0NTVKeVJZdFQwRWZQc1hUMFlLdFBKLVRfVFh6UW5OSFF0alVjbDJGa19PaEdSS1ZLSUdEWWl5dENNZ2ZNUkNUMEVPQU5TN21RNU1KOV9iNjFyZVZnMVVvNGxwQlZZdzNvRmY1RXc3SkVZM3dNUHo5cGpEaFlrQUFHekt5czlCcEZiNEs2TG9lMi0ySS1hSFI4MTR4N1hveXlmSDNRelRsME14SW1sR0NpMWJBZldWRTJ5eklBaEJvN2cwUUJjNWJWZENIYUZCdmViakRvNUxjQ3l4T3VReg?oc=5)
+- **Vertex** · Product release: [MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZi1GVldoNEJjMzZyaFVRZkN3ME5STEExNWJuS0xmT2JseTZYRlFvT0hnOVJsYmM3VHVzQm1HcTR6ZDJ3M2xaTmtCdkVJVWJIbEVPR1FzUy1PN084NXp1cHc2RmFveF95YmlUdTloV0FpTXhNQ29XVFBIcWFDQ0YwcEljM2c5a0ZJc0ZfV0NjV3M3aVFLd0JScWNQemhRV0RnRjZSNGtfSjFTQ0UzOXktM2VqRFdVb2Z3alk4?oc=5)
 
 ## Capital Markets Technology
 
 ### Market data / trading / execution infrastructure
 
-- **Bloomberg** · Product release: [Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFlzTkJvTnk4QUpXYjJPbVRpeE94d0FHUU4xRHRJUzY0MkdIdktqOGhEQ3VvaExzem1kVjY4c3RxeTFtRGt2blM0b19Ma0ZCdFdQMHA1YTFvbUNVY1RwelY5RFJPZmhLa1Q3TWs5dF81ajdrdHBEN3VzOTU2SDFGQTAyQ01sang1Ykt1dThZQTl5eHhDTkE2QkhJMXIxVi1tbjh6WGgtNlJNU2RNY0hIVg?oc=5)
-- **Broadridge** · Partnership: [Broadridge and Superstate team up to expand tokenized share voting](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXVyUnpGc2RfUXF5U2lvdXEtTExFSG5UUm1Rdmkyd2RCcXU5aXFCRGw3b2pWMzFfSXBRMzJMNFZjNW5ST3JpVFk5bTJtUUJ0cWVhQm9pQmExZFFkRU0xbUJkZmpyTmFxc2JjenJQMUl4d2UxVmpTNno0akZvZ1Q3aXo3dm1JMEYyRFg5MFFVN3VSal9LaXd0YjZJUU5BSGwzVkhoUHVQVnplRmYyZUd5cGdrbE9yd3Vza0s4WUc4eDRQcVE5Q0NSSw?oc=5)
+- **Bloomberg** · Company update: [Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHhTUzJIM2wyQ0ktZTdFZ1JXZGI2UldZcXYxdXd3bmN3dEFSYlRfQmNzQTBtOGhsM2lqeDZrdVBPZWpJdzlLZG5BNEJIWFBZbTR4Mm95eGc2MENzR0lRUGJLcTAwUmRYZWZCcUhkbVdJUlQwakdFblI2Tnk0aXNObmo2OEhvQmNxWlZPOG13eVdZaUF2OEFYSjFqbFQwc01aVmhnb0h0VkRrS3dGWXN1b1VMTQ?oc=5)
+- **ICE** · Expansion: [Tom Homan Declares New ICE Expansion Plans in TPUSA Speech](https://news.google.com/rss/articles/CBMigAFBVV95cUxQak01dUV2ci1acERuaU5vRkVvTXV5NHltMnVTSU1FclhqTXJVeDZsYnVIZUFYZXNtWXFSdXZTTW1Ocm15RWl2bU8wTVI1d25PXzVWSkVVODFtYmlabjVzeGFnS3BlWVlJeDl5MENQWXpLUFlIY1JUMHpSa29oc2xVUw?oc=5)
+- **MarketAxess** · Company update: [ICE Closes MarketAxess Deal With $5.9 Billion in Cash Consideration](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmVVNk44ckNaX1RESDJQcl9iWGtsWUVabWFEejFYUEZyalZTVmRuQ3RaUmUwbGkxMlJNS1FjV0NoSjk4eTA1YUxSM1BwUjdIRnlYQ05RZDV1Z1ozay1XUUxlY285MXBCd3lDSVR3UkNLVG1xNXpCaUxGR3FjWFpsY2IzSW0wOUR3QUM5ZnVXZUM4T0tTYzNxSHhYU3U4Xy1I?oc=5)
+- **MarketAxess** · M&A: [Intercontinental Exchange Completes Acquisition of MarketAxess Holdings](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXzFHa2ZpVnZTT2lmWVRMRmlBX1B5d1owVmRRTk9MQ0lOaDAzUkdlUnNudnd1SUI0YklyUWRzcGw3RC1xUXVfQ3R1ZTN1LWJSY3c3TFVOdF82MkVNYnhVc3NyTkpGVllDN2QtN0x1WnBtSkMtR1Q0c3k4N2FjMUdDYW1fNXFnVWhtc2lBWW92MHlHekQ0aE1zQW8xZzk0SHJ0OExCc0NSVmhjWHZudGRKQVUyZnJKTVlnVjgwTmozeGU?oc=5)
 
-## Crypto / Blockchain / Digital Assets
+## Cross-Border Payments & Remittances
 
-### Exchanges / stablecoins / custody / blockchain infrastructure
+### Cross-border payments / remittance
 
-- **Circle** · Regulatory: [REGULATION | Circle to Pursue Local Licences in Nigeria, Kenya If Required, CEO Says](https://news.google.com/rss/articles/CBMifkFVX3lxTE5qMUlRRWdDemI3VlhwaU02MEhCVG94NlRuVS1TREdxTG5tNmVLd2RCQ1NQLVVEekpBOUUwRUVzRGhNU3YxMEFKcXdVYXJzaTZkNEdxdW5uc1hnQWdoNm1YaG56dENRSEc5YmRKdnU1Nm02dVQtT29ici1sSldQZw?oc=5)
+- **Western Union** · Company update: [western union solana dollar stablecoin settlement](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWVfeHYzRHRpaWg0NGhRa1E3cF9neXZKSDdZUXRmRTAyNVVwZVpsQmlSN1VHSTdtcDBuREhWb3BrR2lhMkwxcDVrQ01Ca3dWNWFIN2tyWGt1aTktRmxQV0tDMUJWMmJwNUprY2syX3Q0dTI2UVB4UWZ5bjBPYXlVRmVPZXIzcDRE?oc=5)
 
 ## Digital Banking / Neobanks
 
 ### Consumer neobanks & digital banks
 
-- **Cash App** · Company update: [Capital One $18.5M cash advance settlement opens Venmo, Cash App claims](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZEpkVzNCRnhPbjVBTC1yYkI1SWZKWkppdkY2VWtKSElxWmRoWFVhdmFpQnJHb3NhakJJSnVLTHY1SUNLdGczbGZGLTJZdXdlYkxEdlF4Q2YzeVQ3YzNTT1R3LW9fVUZKT1RhT1pRd1JHalJGS05JalZQY18tWUNQeDlFcTI0alBGcFF1Z2ktV09zRXc?oc=5)
-- **Mercury** · Product release: [Virginia launches readiness complex to coordinate cyber and emergency response](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1h2VzMweEpGYk9lcy04Nk9KOEpxY0hicXp6Sl9RZW1sMVUyQ0VvTWdlYi1BX3ZJWEJqaEhGNUR3RGRKRnNMaTE5ZERJT3VuMU1jdkdralI0UHNEVmtabjRnS004Y2NFSzZTRzZ5SFJheXl6dkM4SjJXbTU2Zk90NklxUGpCZi1RMEE0ajFwZEFlTDA3VXpqU015SHl3OVp6N3NGWk5UczlmcFJLUU94cFRsUlJsMGo3eXc?oc=5)
-- **Monzo** · Funding: [Monzo valuation jumps to £7.2bn with fresh funding round](https://news.google.com/rss/articles/CBMingFBVV95cUxQOHVzZi1Dc1FqYjZNVmZud2FWZWs2Z3dqS0dERFhVdG9CbFlsLUZvci1fMmFRc1dJYTExTG9LNXVEZmpvX0VQcHNwRmpwTWJCbnZPem9sV1dQMHNNYTV4ZUxvTlNGRVd5U2lTSEk4UVJjVlhfbmJnaTJ4aW1ETGFVRUpZZ0JDbi1KRURVeVplQ0V1S2pGcF92MWZHbzU0UQ?oc=5)
-- **N26** · Company update: [N26 CEO says bank is rebuilding trust as it targets customer growth](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHprcnlVZkNkUFhZMENVRUlxNmtqM0pkOWE3Tlp2SVpCR1VpMVRodFp0Sy0tY0J3RUZJR1AzTTdqVjNWandjZGl0UnRnSmVzNVZWZW5VRTNybEt6T25VZXRFU1RJSjhuaWFfb2hEVXoweUZBUTI3R29UQUJTZ3Bfem1CN0xtUjdIamJhS3U2TzBnRnJZb2dvc19ZMG1iUnZSZ3pSQlhWb1NyUQ?oc=5)
+- **Cash App** · Company update: [Cash App's Block fined nearly $1B over money laundering violations](https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pmSjZhUGRycHhlT2FCeG9BdGRWMjQwZ1hGNjM3ZXNsVTBDMkNReTBkaDhmY1hGTURDckczd01uWm41eUljbV9Eby1aQzE5VHM0V1hkZDNpbWVCNHhaeWRvV3J2d2FYcGtyV0hGWnlHOVF4WldNcWlOWFJnRHlTaFdyQkFSRDNPaVdfVTRyUmg2eVNPSXFDdw?oc=5)
+- **KakaoBank** · Product release: [KakaoBank Launches AI Spending Analysis to Expand Hyper-Personalized Services](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKMHhuOXRGMjBPWkhsN3hDc3JHbno4Z0Q1bHVBa2hCa0NZcDZCaklrbVBRWXBaS0RzX2pjYlVwZDN0R1MwdWdpb1ptMkpmbFZiOFVzM1lacmF0UVk?oc=5)
 
 ## Financial Data / Infrastructure
 
 ### Financial data / private markets / intelligence
 
-- **Morningstar** · Product release: [GAC Launches AION i60 Family SUV in Hong Kong Provided by PR Newswire 20 Dec 2026, 06:52:00](https://www.morningstar.com/news/pr-newswire/20261220cn24566/gac-launches-aion-i60-family-suv-in-hong-kong)
-- **Morningstar** · Company update: [LEPAS’s Year of Delivery: Building a Global Network for Premium NEVs Provided by GlobeNewswire 20 Dec 2026, 02:37:23](https://www.morningstar.com/news/globe-newswire/9899451/lepass-year-of-delivery-building-a-global-network-for-premium-nevs)
-- **Morningstar** · Funding: [“DAN DA DAN” Reveals New Details on Season 3 of TV Series and Announces First Feature Film Adaptation Provided by Business Wire 20 Dec 2026, 04:40:00](https://www.morningstar.com/news/business-wire/20261219541715/dan-da-dan-reveals-new-details-on-season-3-of-tv-series-and-announces-first-feature-film-adaptation)
-
-## Fraud / Financial Crime
-
-### Fraud prevention / financial crime / crypto AML
-
-- **Elliptic** · Product release: [Elliptic Unveils New Framework to Secure Agentic Payment Rails and AI-Driven Crypto Transactions](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWotVnJ3cXc2UlktTFdkdXRLUUQxd2tWRFpfdjdDZHQwRURwcDNlX0dxM1llaXBER3FJVEVQamZmdENaVVNzeFNYRGR3RzdNUlVGazJPUGNEQzJqX3J3NlhjbWNGeWdKVmd1NkRlYnRGaWdacUZrX0lZQndzUDd0aHBTdVlicndURkxGT3VTWW5JNV8wNGpnVXhHdHBkTVowdllvM2tJcVJIMWVtdkJsUFdGRQ?oc=5)
+- **Envestnet** · Partnership: [Envestnet and YieldX Forge Strategic Partnership to Revolutionize Fixed Income Investing](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXI2UFZ4UUVpU2RpbzZ2YkJheTVqWTlQYUNDdUl6MGctcDhSYnp4ajNMa1BQZGw0Zm5OUXRGQXhWNUZNemhnREtmemJGZXRjZkVBbzNkaG5UeDV2UTV1WnBKX1F3NERETGhjREE4OTN2bmVHZzRreDRtLS1NLXFKaHdpdUp3aEdKd25YZFZ3bjRlRGJzRm5CRTZTOXhFS0RHQ3FJOWxPT3pOemlCRnJQT0FHSQ?oc=5)
+- **Morningstar** · Company update: ['This keeps me awake at night': Could rogue AI agents empty my bank account and life savings? Provided by Dow Jones 20 Dec 2026, 13:30:00](https://www.morningstar.com/news/marketwatch/202612205/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings)
+- **Morningstar** · Company update: [CVS Health celebrates passage of legislation expanding access to pharmacist-provided care Provided by PR Newswire 20 Dec 2026, 11:09:00](https://www.morningstar.com/news/pr-newswire/20261220ne24556/cvs-health-celebrates-passage-of-legislation-expanding-access-to-pharmacist-provided-care)
+- **Morningstar** · Company update: [From China to the UAE: First International FREELANDER 8 Vehicles Headed for Middle East Launch Provided by GlobeNewswire 20 Dec 2026, 13:39:29](https://www.morningstar.com/news/globe-newswire/9899488/from-china-to-the-uae-first-international-freelander-8-vehicles-headed-for-middle-east-launch)
+- **Morningstar** · Company update: [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? Provided by Dow Jones 20 Dec 2026, 13:00:00](https://www.morningstar.com/news/marketwatch/202612202/my-brother-is-broke-my-parents-are-selling-him-their-850000-house-at-a-discount-am-i-selfish-to-object)
+- **Morningstar** · M&A: [Perion Announces Next Steps in Merger with Affle Provided by Business Wire 20 Dec 2026, 11:00:00](https://www.morningstar.com/news/business-wire/20261220703453/perion-announces-next-steps-in-merger-with-affle)
+- **Morningstar** · Company update: [Stocks just surged out of correction territory - why that's actually bad news for the bulls Provided by Dow Jones 20 Dec 2026, 13:00:00](https://www.morningstar.com/news/marketwatch/202612204/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls)
+- **Morningstar** · Company update: [iCAUR The Classic Journey Debuts in Latin America, Beginning in Ecuador Provided by GlobeNewswire 20 Dec 2026, 08:12:05](https://www.morningstar.com/news/globe-newswire/9899466/icaur-the-classic-journey-debuts-in-latin-america-beginning-in-ecuador)
+- **Similarweb** · Company update: [ChatGPT Ad Stats: 181K Advertisers, ~90 Countries, and Growth Has Moved Beyond the U.S.](https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats)
 
 ## Identity / KYC
 
 ### Identity verification / KYB
 
-- **AU10TIX** · Company update: [Coinbase Au10tix Data Breach: ID Records of 17,382 Texans](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWhqRllWd1I0U1hUdkF5QW92U1BiRllQMVhLend6QVpQRVVwdTVFYzZ2RVc1T000TkQzWmctbmFhclpIeS1fOWdUOGhHc1cybFdOQ1lDTmxWZzBHaml2bFQ4b3dQck5LZm1DVjlMZURzRVd0cjgxWFlJVTZmT2pvOEt0Q2w0bzBQTTNZQnJB?oc=5)
-- **AU10TIX** · Company update: [Coinbase Denies Exchange Hack After AU10TIX Breach, Says Customer Funds Remain Safe](https://news.google.com/rss/articles/CBMifkFVX3lxTE5rMnJaRWRDZFZ2Z3Q3c0VRdGplblpycy1EWW5tLU1xLVdQZlZaVXBEbnYzZ3MyMUZFVVlDckhQUkZJM0FrTnozTUZRUzlKbnNaeF9HbkRQN0V0QWppcWZpa2dtbDlxd3laek80U0l1VmJ3T2VMQngxRHFCVzlJUQ?oc=5)
+- **AU10TIX** · Company update: [Gumtree Confirms Data Breach and Urges Users to Change Passwords](https://news.google.com/rss/articles/CBMieEFVX3lxTFA4Vm4zWTdySlpCa2dHaWpmUXNkQVVlZk5zamZENWM3bzg3MXRoOS1oYWNJNDFXUVQtWTFLQlBrYkpsTFFvemVvRFlnUm9qd0xwWEFnMDNoWDVxU0tMRnJScHFUY2hmS1gteFFLTXZnZlRxSnY3Nk45cg?oc=5)
 
 ## Indian Fintech
 
 ### India payments / banking / fintech
 
-- **CRED** · Company update: [CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjFVb2NhR19BdzFOQWx1WUF6WlZLVDdWdC15N2tOZUVCektMUFowSm96d2F6ZGVBYk4tbjd6S3JsTXdsQjBFUl9fckJRbFVvVjdnQzFFUjYxNUR2SldySkxZb0lFTUNiWFY1cjdSTEhxMUoyaWtEZjNKSXJwUERiLXN0YTRQQlJXQVd5ZE0yVG5sc1p4Yi1OQS1HblVTalVkT2JBY3RyaEg1YVl6TE4xTzFqbDF6a0FGNmczUmo5bTVYc1c2ZV9CY0F1ckRNcnVzZHNxdXVFbklac0ZoTnNWWlZuMnktX0nSAewBQVVfeXFMTnJfZ2VIVEh2azV0YkhHeXl0bWRLQnZRWnZxZ2F6RXRmalQ1ck1DRGE1RmhMd01TTmhoOEtONHJZaHVya2JCRTBhMzUwVlZjM2piY2hQWFlSMVFoRFJiNkZyQXNJU2hnUV9UcEE0LTVqVlI3NFNfa2JaczViQnVZMzNqTjN6eW00bmFEVmxPRElJX0MyS0p3UzRqaW5xbDgxdmptYkJjdXJoODNiUGowbjJUTXVhN0l4ck5GWEp3Z09YTk9OUkJBaE1sQ1BFeHhPcTFTbkEweVk0bGt5X01OR3hsQTlYcjFGRDBDa0s?oc=5)
-- **Fi** · Product release: [Solo developer sci-fi factory game 'Systemrise' launches free on Steam](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkeFFNYlBobnQzWU1VQXFqWVVzX1JHS2NoMWNBV09zcWswZEVUMWVleVBXUERUNEswV3FwVmtVc2VaUUJwZjJkYjJWTzc0RWE3YnVxUU5adXU3STZ3?oc=5)
-- **Jupiter** · Product release: [Oracle (ORCL) Gets Project Jupiter Pipeline Approval and Unveils Clinical AI Tools](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUUVkVVMyajk3OFFmZG9UaktUeFJyTEpjWVk2VTNqTXRSd1poSjZEdXVjdlphOTRpZDBPeTJlWC1UdUprQlRxY0luajFUdlc5MmtKaXQ2VjJoSktFQ0c0ZE9NcGI1WHpxSUhPU3lUaUo1dlFDLWRSdHI3Z0xOTFZaRUI4Y2FWdEhrSkZkcWJhYzd6MVhwaWRTQmVaeVlLd2dvMW5mMUljY1NUQXByM2RtV2o5NkZWR3Ixc3p3eno2NWPSAcYBQVVfeXFMUERLMWVSOTQ5UmhPUkJIbUlSdG95endPMHBLRS13UHJRNmxGNFJCbEZ3MWkxdHBJT2RHbTZCZzhBUVQ3bDM3OTJocHdtdGlzVmVhNi1jMEZSek1oMW1SbFIxc18xM0JaUDlJSFhKTHR2SThVaFRSZl9kMVhCRS1NTmFNTmJFSURXQTRNV2M3bmpham9fbjdiSGtpamhRbDBYa2w1N2RJX1ctUG1ySVkxV1habG1tWXNMakozT3NuMFlWWk41cnJn?oc=5)
-
-## Institutional Crypto / Digital Asset Infrastructure
-
-### Institutional trading / prime brokerage / market making / data
-
-- **Bullish** · M&A: [Bullish secures regulatory approval for $4.2B Equiniti acquisition on Solana](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaExPTFRwTjBSbzYwR0hJcWhxOHUzOVR1ZnM0Y29YekZqcThtNExGcVZ5MmI1MHU4TnA4VFFLZmdZM05KYWw3ZVZlNFUzU1dINU5RdUoydllUYlp0V216TGtXeHREWmpQaHhNemtmNnAxRTVlalpYVlQxOG5fay0tZjFSOEtYaUNRQjkxc0Vudjc1U09jSFVMd1VoeGp3RXI5MVNkXw?oc=5)
+- **Fi** · Company update: [4 Peruvians plan new 'climate lawsuit' against Germany's RWE](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHdmdVdYR2Fnd19lZmV2d0ZoQXU0Z3V3dFh3UnVEZVl1LVoxYkFjNFNxOFgxTEE5Q2g5YjFXT3RfV0hNdTdCZ0RsQ1gzdWJwNHpHTmVnT2U2Snlvb3h5a3BEU2JoczhrQUMxTGhrSk1lRXVEakQtdk1ZdnZKNTdpU0JxSW9nUy1HdTNmV014YTJ4cGhFQ1dXYVZzcHZUVzd4Y1pN?oc=5)
+- **Paytm** · Funding: [Paytm's Rs 2,000-Crore Funding Deal Likely In Next Few Weeks: Report](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd3VRdmVWS0xHdGx4a2ZqWFcxZThHeWk2WXN3alp5RlU4dGp6VzVEZ1lIUFU5UFBGMDltUzktb1l2UWJFWkREZEF0V29jd1oxYThFVjlsaUtLdmh4VDJFWm5uRS1LLXhzNFEyUFdQVDFZLU1fNjhaNWZ1YU8xeU5XRnp0ZUtRRXVQOHNjeDlGTkw3RXMya3M2WkdnTkkyMDE2Zmp6NDNGT3ZnOVBpbWZ4Wm9uOHpXeGZPaXRR?oc=5)
 
 ## InsurTech
 
 ### Digital insurance / underwriting / distribution
 
-- **Clark** · Company update: [JC Latham receives 2 fines for fight with Detroit Lions S Chuck Clark](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3ZDcWt4eUpvWVdXalRFQXFaa2NhMU5nTmQxMkI1bzBMT01MSjB1R0lLNXotNHoyblNNZlVFNzBhMVFUUjd2WlNOZ3dpSk9mTGlERDBoclk2TVpCQjJRZ2xBekpiNGZyQVdCWmdRbWsyb0kzaEZxWHBnZG5hTERueUVrcUlraklTQ1EzaUVmdjhaUGxNbk9kdUVia192X0p3TEhEZmVZZGpWZ1lpbXFrVzIwNWpqSU0t?oc=5)
-- **Clark** · Company update: [The Berkshire Eagle Events - CASHEESH 500, co-curated by Lauren Clark & Geoffrey Young at Lauren Clark Fine Art](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXB2emxjV2ZoOW9RSlZweEI4RTJnQ05ERTRITGFyZXJGdWU3UzRfMTlwVU1lQlZRRmxWU3A1YVo2LUI0ZVJ3TENuNzRyU25tcW8wOFNVbUJBb2EtQ1dvN0JYTTFKV2c2NU1EazhUQkMwWDV4TmFaMTdRSThHYUxUOV96eTMxZVZUdk5SWGdxNXZVOUdrQ1NkMVgxTTA0VUFjTXctV3BycGVpODFEN0xIZWRhTkptdnJyQmRIMGV1ZXg0TVdNVl85VnJTYlU4NXZpQVl1UFBlRFkzN2p4dzRiZm1PRXg5alJ1c2FyYnNB?oc=5)
-
-## Insurance Distribution / Comparison
-
-### Insurance marketplaces / comparison / embedded insurance
-
-- **Credit Karma** · Regulatory: [PayPal Cashback Mastercard®](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjN2Qm1uX1NmeEd1NWtsRTBaWTZuWWlUUmFNV0RyUDRQVWVmdnJLVXNDM2YyaEkwQnY0WGZnalFCWTh4VGY1NVpwOXk3WDFRWHJKQVpJcUxKTVVMSXdpNEtBTkU4RFdfOHU3REVSdUdPSHI5QXBBLXpCazQyNTZ6dm9B?oc=5)
+- **Marshmallow** · Product release: [Starbucks launches Snowcap Marshmallow drink collection and Original Bearista Glass Cold Cup](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcVoxY3FDMG9TZGpsWC1WTVlJQjNjVGtnR29Bb2xHOFRTT1VNOUFoOXNKRnJDTTVjRVpBMlBlTGtLbG1yTFpBcmt4a1hxV1BwUzVYLS1LeFlvWExJZTdLSFA1XzFieUVZOXFoSXNsWEd6TWppWnAwR1VuRkZzV3FwZnJR?oc=5)
 
 ## Investment / Brokerage
 
 ### Retail & institutional brokerage
 
-- **Gemini** · Product release: [Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVl3UndyRTA3WmY5c0NSREwwdG1PLWZSMFF4U3U1dXVsVjBnc0xzWEFCSGtJeUtHNFlUWndzM1U5eUxocllQQzlqYkFEd1M5LVBvWjB3ZUxwVjUyMmcyZFV4eUZWXzBHcUVSZ0lGdVVGVDhOMmZrSXE1akdnaHhBRVRaQmVmMU5EcER0Rm8yTm5mYlpKa2xsTk5NcERFZzhM?oc=5)
-- **Gemini** · Product release: [Google launches Gemini Helium, a cheaper model for the Gemini app and Search](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kLXhBVllmQ2lVREFjUlh6UmFEMzJWdFJhcURZLXBMX3dRUEZUVjMxNmlIVDdBRFNLaGJBMnRSbEV3c011RU83MGs5WjgxNWFzbDY5S3d3RjBPMEtpU1hn?oc=5)
-- **Groww** · Expansion: [Groww allocates capital for IFSC broker-dealer expansion](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUZCa1pKUFRuQWprMllpMkloSUVyUUpQXzcxb3pWVVJjek9OU0RHblVEclBTS0VKRkQ5V3ZHNjN3MzZreUZIT1E3YWdoZUtvazlTVkh4VUQ0TnZvRFZBUl9ndWQtdGJTWlZFMUlmQjJleTVram4zOW9DNzlDdVVfME05OWRDLVFNeThHbGdOOFpiUXhHeHYwak1NamJQaU93QU9rTkQxTHZ4bkoxUlhscw?oc=5)
-- **Kraken** · Expansion: [Kraken owner hasn't agreed to NBA's $8 billion asking price for SuperSonics expansion team, per reports](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDk4SjUtRktHSm1LbEFLdUROM01FeXVucGI1RENGdEh6TnQzMU1jTDNPZUlMSjhESHQtOTdESWNseV9QS19qalEwd25lbHJKQ2tDcDk4R3h4dU02NnRGN1V5ZlRCX2dOSERjdnhuWnR6bURKeVVWZXltdzVhWl9GRjJjMy12UUVfRkRXeDlVNFktZWpHZGlCRGxKMFV3MzMxTjZYY0JfOFNlTXJ6ZUhXUzFsemhUejV3RTYxeVdkMFhJVVdlczVfRTJZMjZGWkl5azhuYU9ibXZ4ZF9rTVBHOVlibk5Mdw?oc=5)
-- **XTB** · Regulatory: [Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSklXcnVVbHExemhSRzBLUzNfWmlnMkZxTDdiVlUtaS1fWjVFdFBZVUpLT2VhVV9BeUdBUC1GMmtZWGJBQkNYRWszelF2UlpxZEtIOTB1a0hoZGJWeWJJYnhzTHYtNTZBZ0RlYUMwX3hBM3RaN3N4OWlsZ2J5dFBydmVkMkFPTkZjR1plQTlRdTNacG5hbURkZHU3dVZSYnFjaXVBbGEwV0l4aHUwdk1tNTJqRTFGX3BNNVh5Z3BFQnN2VDRNbzNZTVYxNDJzeFBKdXhucUhFQW9za1htZ1pCY3NFaWUwNjNoSEVtbEtpalVySU4tR2Mw?oc=5)
+- **Coinbase** · Company update: [Coinbase CEO Shares Elon Musk-Inspired Playbook for Billion-Dollar Startup Ideas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMG0waWMwWmZpd09HWDVfZDZ2WjZuay1ISDBYTjhIVXVrWUV5SmVTUkhWdWE2dW5pc09qSDh0OHctWmdmUTJ0YzhLUm5CUDBIQU5IcjlwdHRYeU0yT2pZR25FSFN0N3pVb0FmSTZwZjJZNDZuc21oc0NQekM2TXN4OGFoMEFxdHVVd1hCVE50NGRSa2JrRWFaOGo2Q29BczFhdXRZR09HeXMwWWgzTGE4eklIZWo5anAyajJUX212Q1NwSThSQjVOWlFTTWhCVmR4Z3R5RQ?oc=5)
+- **Coinbase** · Company update: [Coinbase Dismisses Hack Rumors as Vendor Breach Leaves Funds Unaffected](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOekk0Z3R4M3RZMmR2NFNHLXpnWFlsaTl6c1Jld3RhNFhLMjFneWNNalJLWnhWTDl3NS1QX1hrZVctS3lHTk5NSFM4MzJ4WE1ySktYTWlTTUR4TzZWZTcxS2dPcnI0bUR0ZE1DdGtHc3ZhMk45TUJRNWhLVHNmeHo3Tm13b0FaVHZVdTd1cFV1aGRxUVJtUWdPYjNuS0J0QlQ5RWhnamVUWkh3UUstLUVCS3FIS0N0YWNidlhTeWpzNFEyTDRDMDNydA?oc=5)
+- **Gemini** · Product release: [Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUVNHXzlKSGZuWWRqU25UdG5FQzhDTGk3eXRBMF82S2NsaTNIWHQzZExrTGxGaVVtR0c5cUh4bS1zLTgtcG95UnV6NFRjQW1hSDNyc3I3ci1IcWZtSm9McGx2UFJaX0tLMXpiS3hOUWdUWkNjTlJLSVZYRGI3MXZ3c3FLc1hzcmxtaU5sbkg1MmdreUh3YkUtVFJUM0NTZWhYWWVOT3c0V3lTTVI0TEVNUF80RW1aa2s4cHVDWFVFemJwT1h2WW5VT2pZVThxY01iQUNiQV9ULTg1akw4dTVHLWhicjhuaUFaN0lN0gHyAUFVX3lxTE11MjJ5VU52elZDREZfYk51cWR5ZG8tUFdTalg1T3IxZGF4cVpqYUhra3ZnMFpjMWNITERmUFVKbFl4cFVDQmRqdGJjS3VSWXdrN2JPRHhXeG5UVlQxYXQxdnJIX3RTWkFSWk91ekozVGdGZDJSdUd1X0FaTjhuS0d1dDE3NmNyQjBtTldBZWwwejZvSVUtQzFGcFpGZU0tRFB6MlhRYy1Tbzh0dlc2akFHMHZ4ZmdhVFFqUkFVYWJRbnY4ZE1Gblh3OTlQc3U3QzNhWXBVbzZFZXdPWEVOMVNoVDFud0s0OFd2TFVNYlU3ZFRn?oc=5)
+- **Interactive Brokers** · Product release: [Interactive Brokers Group (IBKR) Launches 24 7 Trading For 13,000 US Stocks And ETFs](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaDdydjBNSFQ5aTZQbUE5bGRoNE1iVXp1WXlqeVd1NHQxai1sVk53dG5pd1lRa0xVdnZOZC1YUEVDb3o4eVgyZ0NGU2s3VmZpa0hHZWNwZXhiWWZlZkg1elNGbWZGOTlHcnpYTWU0N25HOGl5M1RqYlhPUXB6c1JtRTg3UFhoZ0Q3RlVQakJJWndFY3IyVGQ5NHF5RnpxY0tmZTN1QUNHOVphd20tcHQzZEZDWmc0TlFDZ0pTVE95enlBOFRMVHRGdDd1bjk4YlNZUU96QndIbmR6b2lobWZmdXVVZHlEc0ZvNzZfZnprb9IB9AFBVV95cUxNWXhQcnBqOEZ2QWRLVW5laF93ZVI1SVhQcnNrSjFFYkR0OUVWSjM3b25LYkJ0R0FYSWJYTG1JT0VNaFNSWnRCR2JFa1p1S3owX3VveXBqd2h3S09GcU5nakl1cm5rNzY3Ukphbkdxc0E2NnNvclpVYzBEVDRrZnFUVUl3WEJqTUpJdnRUeWhKSXh0V1Y5MURvX1ZnZEZ6b29DWVA3VUl0cXpBNWZyN1Y2RXh5NFBxSXpBV3VIbUdLZjdRWGlnZDhaUzNkeFNkZ2JwdVRfVEZvSmstRVE1ckI2ZkNKVDA1dGExMEVQbUJDaHZZenR1?oc=5)
+- **Kraken** · Funding: [Kraken launches Onchain Borrow for USDC loans backed by Bitcoin](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbndmSWJBa0wyS3piMURyT3g5Nko1TnZmWHo5N1ZTZEZBVzluU29VYkVCMW9RdWszQWNUQzJUWHZMVnNFOFppemFCY1l2ekI4el92SFlGdTRuaXZHQVhrdE0yNk1iTlZGRnA5bzZ2eUJ6OHRraXg5U2RfbEdvQ1lndmN2Z3oyOThFd2VmVEtDYzZMamNqSnU4RWVIMHY4RDBINkg1WFhqZElSLWdnSXRlVzJ1UzQ2amNxV2xFZWY2a0l4VHFQMEpj?oc=5)
+- **Stake** · Company update: [Key facts: Carrefour wins stake approval; sends USDC abroad; soon decides Atacadão's future](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHEybWppYWdaZjZMNkQyMlF6LWduWjJzY1haVDRUWVVJT0hkQmczeklEZ09IMEVzcG1PU1JVSzB6UVh6b1lxN3dTVnBfeVVtcnI1eTFqUEgtX0VrZlhrS0JZamotWngtZ0k4M0d5TUdOYmRJY3VkbVljUDA1OWI4Q2FqdVNpLUNHbVVSODlZTWZXYURuVTBZSW1oa3hudVJEalhHYi1UaUdqVEs1ZmM5b0p0elpfQ1A2ZkpBOGpxZEtEWGNCWWRCYi1qT0tFS1I4ZWRTRmlhRjRQaDJMYmZmUmVMVXg?oc=5)
+- **XTB** · Company update: [Key facts: XTB gets licence, plans 2027 office; commodities yield 88.5% of Q1 CFD revenue](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGFWaW0tTU82d0NEWmQ2UFUzZlpmUnBIaW9mbm5FMnlvN0VGc2pVWWs2N21ucGpsc1lEWkFTM2xfM0pmUmFFSlJWQTZmd2lqdW41SF9ySEc1QjNTdlF0MnZPSTdLS2E5OUxqX1l4VDJkQTRRX0EzNnFUdFoyR25vYnNxbUd3Qk9id0gzZkY2SDZ3LXpTQlZYdmZEUjI5WEhFUjZZcUN5Qk5LRHNzaExYR1R2NWx4VjFLYXhZSk9qTDB4U1BIU1JGTWxHYTBSaGdyaFBLdGRzcmlxU1A0Zko0Uw?oc=5)
 
-## Latin American Fintech
+## Lending & Credit
 
-### LatAm banking / payments / credit
+### Digital lending / SME & consumer credit
 
-- **Clara** · Company update: [A ride to nowhere? Santa Clara County probe accuses taxi company of “fraudulent” Medi-Cal billing following NBC Bay Area report](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmV1SEd0QWJ2cFdoNmVNN2gzeHE3bkdBUlBvZXlPb1A4NThxZW5rOXlYY25mWnJCN19yZXY1YVl6WjFNUm0tYzBRNGJvdzdzb21qdVFfc19iaXZ4Q0lWWTY3MG9ObHk2aGNjZFhpeEdXZGFaSFQ3SVFFRjRDMFZTdU43eW5zVTVGdTVUbUpublBTdWt1TlowMkt6NDY0RWYyX0HSAaoBQVVfeXFMTXF4cFh2cmRpcWs4VVp0MU5pdU54VmpFNDRVTmF0dHdKTFhXRE4yVEF0MXZFbjRBOHprUk9PbHJEVzNYWjlrYjlhUTNlQTB5OUV1OUV1TENaeHZELTk0bHdjbDB1RHJHREZVYWNYWkN4blU0VlpEUjQzV1JRaXo5MjJMajNEZWRFclZlSWpsTWR6akR4a0hmeldtcjU3MmYtc1ZXdUhuTEhrSmc?oc=5)
-- **Clip** · Funding: [User Clip: Clip: Funding for No Child Left Behind](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTlTRUp1YXJIVG94dmJqaFhTQTZlb3o3X2JBNXhQU0dndjl0cDJPWjg3Z2dqbWt4WS1RRVhrNWRtRVk3b1A0ZkE4ZkxVdU9nX2tKTEhJWXRSX0x3YlU5bExzcFp2QUMtQmNWaEtNXzI3VTJQSTM4N3k5RlAzVzE1ak5xZUtYaXRLS1pYWVJkT09KNlVWZGZVeThhTXFjOWQwZkZFeg?oc=5)
+- **Upgrade** · Funding: [Exclusive: Gujarat Offers Up to 80% Funding to Upgrade Old Industrial Estates](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbTlNUnZmaTY3MXRmUnZZM1d3WWliS3oxRGZRZzVJcFVwZlBrLUtOdTFaZ29aajlsbFlwNk9DcnhtcmNaaThqZldPeU1XOWlvTTVwMTVjemRhREplNUstZ01CSUpITWpqT3E0Z2llc1owakozV0tqZDB4Umc4cUVkamtiNFRIOVpfNEgxeGhxOVlKMXJlQ2J1Y1gyV1VvUjJhby1jWVRkdlNGRzlGTk1DQ3FmUDBIZ1ZJVm5FWmF4NzU1WV93bjVGN0M0cGNpb2xpVDZxNmdwR3J3VFE?oc=5)
 
 ## Payments
 
 ### Payment gateways / PSPs
 
-- **Global Payments** · Company update: [Convera accelerates global growth strategy with appointment of payments veteran Craig McDonald](https://news.google.com/rss/articles/CBMizgFBVV95cUxPdDBUY0Y1NnpjSWF1dlJRdTM0MVlNclVPNTItS1NYdTd4b1dJNGdNVW81YURMcDlFSUxjNUVReE14M18za3dOb2xRRDg5R2FiMlNvb1lqTGZEc21UOFlKNHp5RVd2ZHZ4Sm5iSHBvWnFTWmJqRU1KRWFnaWVjRlk5RE9ObE9RUkVYNFk1TGhvNk1XZkNKSk1Md05PclBnazhoOFM2MkVWZXRKc2NBS0JveWpMb1Rja04zYUZCbjlLQkhzVi1YaXNqeUQzZ2lMQQ?oc=5)
-- **PayPal** · Leadership: [PayPal Appoints Meron Colbeci as Chief Product Officer](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVJEbFZoS29jelRJOHdQLXY1YnMxT0FoNFYweFRhdVpYWGhya2F0a3gwX0w5amNpcW9jZ2tBM1pvSl95Q2h4SGhIZlpZeUp5S0JjeTFaRmR5dldBQnpIZzIzYWM5WGFCS3lmaFNfZG1Oc1RTc2cyejBTYkJhdms4TW9YWDlzb2V5ZGpjWUFENzk0RldQdVBaOW83a2dYaUhNTEVEelRoRVprYXdnajVj?oc=5)
-- **Stripe** · M&A: [OpenRouter Stripe acquisition gateway](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZY2RfMk1BVHJZM3lHeW1Bd2ZMVExhRENmNmlxMi15YmR2bWFHMXozV2lCT0hMOEJsaXJnZ3cxcmZzWHdQLVNtVGNUMEdPaWhZVHh0SmZHcDhzZFJyYUxRTG9GZUNmaUxWMEVLNlRpLXkteklBSWt2Uw?oc=5)
+- **Fiserv** · Product release: [Fiserv launches post-quantum security practice for banks, credit unions to confront cyber threats](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzFOU042SkJWekJoeWlsWk1HZ1dod0tYRndTUGJncVRoZVNRRGp3WkNBaC1FMWRSdkx2NHg3TlVMd0diWG5rNVZtUkhCcDBGTTI1M1RwNEdYX2ZFeGRKeThGQncxNllfYjczb3JZdTRRa2U5VUUwdFdOSC16bnVQMGdaN3lncHRKeUlPN25mMy1aUVBNWHlKSGZOUnUta3hMbXJYMW9EbExWemhWWlRILW5ULWNqb2RzS1pqREdXX0w1UVd6V2lGZVhSX2Z1WS1CYUtTNlFwTndSTWFpNi13VEZIc29vODdlM3hqY1B0cGY?oc=5)
 
 ## Payments Infrastructure / Merchant Commerce
 
 ### Networks / acquiring / POS / orchestration
 
-- **American Express** · Partnership: [American Express and Fiserv expand partnership with new card and payments deals](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTRFWF9zdnc0MVl3T1g2QzdYSGpFQVVzYUNFa294VkRTN3JMdkxINkRkaHNxdzdxYmptZmJVNGhTclFPTUtTOTlOMl9kNmpEb1FzOWxtWnAteXB3YkRURlFVYnVQai0ya1JyamFGOXhiU1hvV2lnNkVVOC1HYnl1ZVN5eEdKVXU2YkRlM1lnYWM4cVhMX0JaLVhXdWJNdlc1WklRQzlLYlJ2NDEtTDFHdWQyOTc3UTZDZ29pZXFpamlSNkRkbDQzVGtzWWJjaVIzV0hhWmFWMA?oc=5)
-- **Discover Financial Services** · Company update: [Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSlJ1Z1pHeXRYTm1vUnY4T0JabFhGeDJrVjdLRzJib2tBcnh5RXVvcWlQcklzTjZ6TkZxY0laSGEtUFc5b1FDbTZiOFd5Tzg2bmxSZDhXOWFsbHdTblhDYXQyMkdOamxZeHN1RjRYRTBfY3hiRldYaVdzUGhMS2Uwa1ZnVmJtSVB6bWNvR19PeHp4NUlrM3B1Yy0zeXFJdndTVHdTLTlBVFpzeVVabk5WdW14VUFoS2FZWW0tdmlJNGYxR2xxaHdYcWd0T3JYUFh1bjR1UFJ3N2ZGcENr?oc=5)
-- **UnionPay International** · Company update: [Hong Kong links instant payment system to UnionPay QR network](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlFMQUZUekhWbVhSTm5zRU45SEROeGd3X2RJRTRnZlg0bWMxemN6UkZtQkdhNmt1RWxhRDFIdHkzTU5nSzN0elliQ1REQThNeFA0TzhVcEhoT0VGdVRnNVR3aEFuRXVSVEt6RjFXbFExOG93UGNrVjMzV3dBMnppVXIwLU1GdnhpZjRocjczZ3VCUEpQa3loWjEyMlkyazhn?oc=5)
+- **American Express** · Partnership: [Mercantile Partners with American Express and the National Society of Accountants Launch a Small Business Credit Card](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXNONi1lcTczLVlKWWt5NzNqeEFIcjBGVW9aUUhLT1ZCQnprLUtkT0tmdDNXQ0lsUDN1aW93YXJHN1NldWVXdmhJZDhtY3A4Q0tBU1dIOWh5SEpaUFoySzdPaFRYc0NVY2FKU1B6RUhYYmRJN20tRXl6MFJyalM0VnhITUMxaEUtMGtFWFAydFR3bUV5M2hoc2xOaTJHRk9SZEJtZG9pc2FmNzVlZF9F?oc=5)
+- **Lightspeed Commerce** · Leadership: [Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors](https://news.google.com/rss/articles/CBMitAFBVV95cUxOamdkSWxJTzJFRDJVVS1HY210REpzcTAwYkZTazhXazU3SjN4ZUlBTzgxRGFwQlhvWXc1OVRwSld5MVVUdlB2NTY4UkRzQXR6NGFYUmNwU2tyb29sclpSYXpUZ1hmWjB4bF9KUk5ubzkyYzRQMWxpZy1fX1Ixam0yYl84ZkJmNDlOWVQ0Q1Rrei1RUXNCdFZxWl9LeEp2MVc4X3ZmNlY2VExqVW5KWEFpaEQ1ZEw?oc=5)
+
+## SME Banking / Business Finance
+
+### SME banking / business finance / vertical banking
+
+- **Arc** · Funding: [Curtin secures almost $5 million in new ARC research funding](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDl2SERnLUZfc2ctOTlQdmZRQzFUQW1LNmpuMGd4R1cyWGItc2ZqZ3E2RFpyX2VjcFYxeU5HVTM3Sk1aSWd6S3JGa0hfM05jN1BYbmNzTU54Si1VTXBOcHBISy1tVHItemFGTjJqeFhWRjQyejhJTXVOcXdQSnozdnlYSWNaXy1teE5ac1p3SUFTdmVmdVZZbEM1TTV3OUJzMUpqclRITnpyUHpwaW9xa0cxR1ZqaWZ5LVYycUxhQXNrbE8xVHc?oc=5)
+
+## Tax Payments / Government Financial Infrastructure
+
+### Tax / e-invoicing / government digital infrastructure
+
+- **Wolters Kluwer** · Leadership: [Wolters Kluwer appoints Kevin Cohn to lead Libra by Wolters Kluwer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlFfdzFPaWdzWnNwMHN0VllXXzBqVkk1WXMxU0xtWS1PdEt0V01PVV80aVRtZnRKOGp3eTZsMzhnalg1NDVORkZ2NXhCdEFIeU5WdkdGZm1ENW41dkNxc01mQ3F1TW9MZmZpR3Q1b3NCUnJ6TlloMlRuc1ZET1J5NVZmNkt4cXBDcDdsSFlKaXlGQ3Q1N3RsOGd6Sk9wUWFvVlJ2Sk5NMWxHOVFoX3ZRZjF5ellDUzhGM0hv?oc=5)
+
+## Treasury / Cash Management
+
+### Treasury management / liquidity / programmable ledgers
+
+- **Oracle** · Company update: [Oracle CEO on Layoffs and the Roles AI Is Creating](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHVWbzZiV0t4ak9XNV9TOGUxOHoxVTl3OF9SN3dWY1VWR0NIbnZoeEIzc1BOZ3E0Q25CTXhYY2pFT005aDRydWs2N25WNDBKdlRlcE1jamN2WjQwMUZrdWtOcGJWaG1sUVppSThla2xFQnJKcU81TVh1QzVzVGhtOE8wakdnWkxvTVhYeGZHdEltX2t2TzZPM2ktRS1CQ0tyM0dPZXdIN1l1LVZNc1VmaDJiRTRTOTQ1QWJGYW9WeTVNbm9o?oc=5)
 
 ## Vertical / Industry-Specific Fintech
 
 ### Vertical embedded finance
 
-- **Built** · Product release: [Google launches Lyria 4 AI music model ‘built to work like a collaborator in the studio’](https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5)
-
-## WealthTech
-
-### Digital wealth / advisor platforms
-
-- **Public** · Funding: [Minnesota Families for Public Schools fights for education funding](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTTczS29yMWRHOVRpdzZCclFzYXFwQ0o1MFZ0MXladXVERktPbW0xaUtidGE4ZG5HSEt6emc5R1Z2a1N1YVJaNWVSZXZBbE90VTV6QVpxdlpOMVdhdnBWUGo0VTJYWmtDNENjSFlUX1RRVUhEUmh0VkloUkdWeHRiOEdJcWpiZUQwUmZNTWNNQklzb3ktcEpzQVBqSnJtQ0RSR2FreWVmS3M?oc=5)
+- **Point** · Leadership: [Turning Point Brands Appoints Lorenzo De Plano Chief Operating Officer](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQa1FUczA0ejBkT190VHA3NGszbmNBSjJ4LWFPdVNSTm1GNUlLSU9PeUpPTjRaeWdaY2ttQlFRaUp5YnBnOVd6dVBiay00b1Jra25KOU14Tjd2elIxUXFucDhoeVVLckpEdlJ1YjFfQWMxblFLV2JKcXItWFNPZlY0NjdFcnI1TFN2YmhBY1FZVzE1OHhLMzRqLVQyV084c1B2UHpRN0QtOEplWU5FWjFVdkVRUEhYOElwOE11WGoyZGNEZEJFR1VieHJfQmRwRE83SWQzbHNYWW1zYURWbTZRVHpTRk1lcHBuU1E?oc=5)
