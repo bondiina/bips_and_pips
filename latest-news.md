@@ -4,99 +4,100 @@
 
 ### AP/AR / spend / close / finance ops
 
-- **BILL** · Company update: [Railways Bill proposes ₹3K fine for stone-pelting, ₹2K for linen theft](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdUxKWGxvandKbUVyU2pJMENVNmJwcExtQVc0LWNyU0tudDFvRkdGWG54YWtjSjFJR3pDTlVaNnkwdVBJcVFSOVJSbkNjU3NHRkZ5Q1hwX002UUs0eFEzVzNsM0tRcThxOVI2MUt6d0NQaVUzTEQzb3hBb1lEQ0ZRSHpFQ1BiRXBnaFZwbm0yanRwQU83Nzg5Wk1NRDVUM0l2YkZfM2pJaFdEWTBia0VYY3VJazd1MG9UU09nYjBmSW1TRmlDVWtuRU9nN1PSAdIBQVVfeXFMTmJzeFRJelpMbWU5RXA5M3NUbzMwVkZ3M3hhc0VVRWQ2M3lSQ0FpMURub0NuSU5yaFVqZXNMZ2FiOWFpZnRYVms2NmVaQ2daMDg0QUhKd0RlMVdiV0Z3d3lqaGg5dWNzcElwNGxxNFU4NHhNblJSWEZVUDVaOE5vVERrQmVhUzRqeFdYTFg4OXlsNm1FdUl6U0puQWdwX01OVjBmbl9fTTJlYzQyaHhpRndkYVotTEVlS1Y2TG5CVUxLMnZvbGg5RlAtbklERE1UM0xn?oc=5)
+- **Ramp** · Company update: [Allied Gold Announces TSX Approval of Normal Course Issuer Bid and Provides Kurmuk Ramp-Up Update](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNk45WUs4cVpzUnBrdmtyekpKdHNGRGV0V0ZLMGV1Q1hPdWMtUUVyMEVmZ2pwb04tVm5XcVFoTkVoak1iT2lSMThOT05CYU9XSm56ZHNtSWd4TnI1VlIxX1M1SG1kWk1yd1FRWEZDSzQ2RlBPSHR6UkJCdUttU3JEYm5oQi0wM05lVndIN2hYNDg3RVpOc0QzWEFleGROVTd1aWxnb3JQWUdnbzVQSGc1em10ZnlIR1U1aElWeXE4WmxLZGV4RVdPQ3pwSkZja1RMQ3dpZTlFTUZ1ZEZ4YkFpRDNLdTJwTXFIUjkzdXJSQXVMejY4RFF4dlpOYkZqUQ?oc=5)
 
-## Banking / Core Banking / BaaS Gap
+## BNPL / Consumer Finance
 
-### Core banking / digital banking / sponsor banking
+### BNPL / point-of-sale credit
 
-- **Increase** · Funding: [The state will be allowed to increase funding for already launched concessions and PPP projects: how the new mechanism will work](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2JOakZ6S181c3RCazJvcmd1VENqNGZLM2lJeGs5bmpuZ0NYc2ZJaU15WmE1ejdwOEFPZmFENUlMdXQyOURycGZIeTlqZFVfWFljeVZ2ZnMyc0NNVjJtUHRCM3dLdkV1VFA4LTA0T3dGQnBTeTZCdm9BMldFdHJQOFVEVjRDeHN3RFUwTjNidlVvaWVTY2N6MVZteDdzZGt3SUs0MENGUW9mSl92WnB6QkdVaXRvazQzSXpaZmNNSmR4M0lIY2djZGhyUGtVT1g2WURvZmxxVjhyUmExOHJYU3RzcmUyRUZuVWtNd1A1eEFyQlE?oc=5)
+- **Zip** · Company update: [Big 5 Sporting Goods Reaches ZIP Code Class Action Settlement](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1J1WG5hNkk1VEltQ1RkMnhScVl5UWtERW1yOXJNV21GdkxBNVVUUUJMbGp1bXNNdGJvQmFuVm5DUTA4T2xMZWhpS1RNY1AxdUpCRGtuMHJheUhUU0lFX0tnOFNVVkVmaFQyanpVaXNaWkhKLTdYSkg5SlBFb2YwOGFpbkNPMlJzV1hfTnY2RzZRNDBIZkQ5ZGFTQUJ3a2s1QmREellhMEF5QmdPMHpMWWllNHpFcVJUY2lwRWlySFc?oc=5)
+
+## Banking Infrastructure / BaaS
+
+### Core banking / BaaS / sponsor banking
+
+- **Unit** · Funding: [Hawaiʻi Medicaid fraud unit regains federal certification to end suspension of its funding](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbWlMazB1VVB1d3ptTi1WLXdoLTJBVlJoa2l3aVhUYjBocDZMY0ZyX0VMNnYzZUdKVzVwRU1pYm1vbnRVR0RkbzVHd1ZxS2JJZFRTTDJscXdpRTZLRHJReHp2elVvUGY1clRPek1jQ3pxUDFBUm54ME5iMTg4ZUJfNS1CRHZQZzhuazE4NXhQUXlnNGlEZHRManlOckVQdjBzc0Z2Z0dIdnk2cC1ZX0U5LTl6WWFvMGJrVzJCMTNlRzFTekZWbXJUbVNNMEU?oc=5)
 
 ## Capital Markets Technology
 
 ### Market data / trading / execution infrastructure
 
-- **Bloomberg** · Company update: [Ikea Canada alerts customers after data breach exposes personal information](https://news.google.com/rss/articles/CBMiygFBVV95cUxNei1XTF9XbkdCNXB0ZDJjTURjSkFrTmYxaDJuQmVUV3VTa1hBZXVrME1mT2dQV0hDbjJ6eTZuUVRRbFJ0eUZFT3dsRTlnSHF4LWtOa2hNcWxsWmhtTk1nVWdGazBPdUl5N2V4LTNMVEdmWVROS2dQbnY3UkJJMnRzQXllNi1YZlVQMmtZa0wyM0lPaEl1bThZclhYQVdSMVhKWHBWY1BNVEU3Nnh1WVYwQjJKVEpqN0ZlR0dBMk9zb2hrY0EtMVJ2R25n?oc=5)
+- **Bloomberg** · Product release: [Watch Russia Launches Massive Drone Attack on Kyiv](https://news.google.com/rss/articles/CBMioAFBVV95cUxPekJHS0FZLWp5S0lyUzZab3JrYkN3NFRIV1pZM1Rlc09Wc3J0Ulc1eDJKcjFtTk12SHpuMkxCS0tXNGljY2Z0YzQzQVRlUkhnTmJMZWl6Snhic0NxaTY4VHlRaWZaWEFyRS0tQ1REejRxbUdObzFrX29PZ0ZnNlJ2V0JEVkxvX1A3c2h4MFFRTzR0OW9nMUJMZS1yei1LR3Q1?oc=5)
 
 ## Card Issuing / Processing
 
 ### Issuer processing / card platforms / payment infrastructure
 
-- **Nexi** · Company update: [Nexi Card Breach Hit 42,000 Transactions, Some CVVs](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk8xRTduS2k1YnJ2TVpLR2FHMlRBclhnNHVDMTlnQkg5cUNqTGZNa2dmTDk4WncwSkRETk5ldGNxOGJaSDEyR24zdmVoNExlcGNMc0lmc1J5RHRSeDdCUXZTcTRhbDcxaHMtX0NFOGlPREpkVW5tRmstNUhfUjJyb3c2N2NWYkFBa05VX2REWQ?oc=5)
-- **Nexi** · Company update: [Nexi Confirms Data Breach Affecting 42000 Transactions](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jOTlrM1JpTno2QklsNEQ0N0huaVcyaEVOblJDTWFkTTNSQ3Rxc2RDTW5jQm45ZjEtSDlkTU5zZ001M3NLbF9FUW1TMjNKUDVIQ1NrQ3Q2c0JKTUhy?oc=5)
-- **Nexi** · Company update: [Nexi Data Breach Exposes Card Details in 42000 Transactions](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtVUR3VE5EYmhvMlFMU25SRFMxLS1IS1FHMURmUjNKMEFYVTJRdXhOQUVtZDhrdDc4QTBJZWJfdldTcWVQZ0ZxU0IwZ3pKbEx1amRYQktCT3h6VXJrMEVwVm5n?oc=5)
-- **Nexi** · Company update: [Nexi breach exposes card data and some CVVs in Italy](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oMEdsaWl1Tzg3SnVDOUpWa2ZnYndOSHhYREYzZVF6Nm04T0FOenBOTmR4NF9semNrN1ZCN3lsSk9uTTFWQXBlUHpFUml4MHlmYXZ6bUg5bUw3eENiVUpLZnBudW1nNDV2?oc=5)
-- **Nexi** · Regulatory: [Nexi card data breach: what we know and how to protect your card](https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3BTc0JlNmJ6Rjd6Yk1UWjBER0xWaHlGY1d4YmFLSUduLXMwSi1YNmVGQlRCaEh6SGdRbGo0dWJhb1BwcjBGNDFXbG81eWJLd2FxeHpMNnZUc092azdpWllIYjNPdVNWdGp3MGFXOXFTdHFuSl9QVzhFZDZ5WkhIY0dJcDNjbGhoWUZ2Ni1sRmZPa2pNNjRZZWVWRHVNV3pxMjdYeXlaVFBlUlF2TDlxa3RhZzdVdw?oc=5)
+- **Nexi** · Company update: [Nexi Breach Exposes Card Data Linked to 42,000 Payment Transactions](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjBFbTBvaW4tQTBjMUVYTl83OURHSkVjRGdVRzFXR29wdURDalZlZHVOUmhjM3dFQ2M5SW1MSmtjV3hfODJCQ2haMkt1c19MWTdpbDhqQlRrYVdFUFc4Nl9RS2xndDJTbXk1dkdCNWpUOGNpRUt6Zk5lZjB2WU5uOTAzWU9DQ1JSVHdVSw?oc=5)
+- **Nexi** · Company update: [Nexi Data Breach Affects Card Data From 42,000 Payments](https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc2tCbHBhQi1uZ25qXzRZY1pMMXEzUGJLdFgwaTAxVmdZRlVWeFVEc2ZwWmVURU9oeVY4QXQwQ3RfN1M0cS1wTnFveGttMFV4VENFN09yeXpJWXBFOTBXc0FMaVZyQ1hYQkN0akNFNA?oc=5)
+- **Nexi** · Company update: [Nexi says data breach exposed card data in 42,000 transactions](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKdWJ2U24yMW1EZFRaZzNablJja3NzRlF0WjU0c2FtOXdPWTNoaXo2NkdlZEYyWlhtQWE0dzJ1XzJHRGtpaGlneWk1U1ZCWkNDNEp4SFZPTUF5THprZE40NGdPeXZxZw?oc=5)
 
 ## Consumer Finance / Financial Wellness
 
 ### Financial wellness / EWA / budgeting
 
-- **Origin** · Company update: [H-1B visa scam and PPP fraud: Indian-origin CEO admits guilt](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTg1dkFZYlg1ZkI0dWJCVjVpX3NRVHJpQ0tDSjhjN1NtdG9jd3hDOXBSWE9OaDNWV25NdEZ4MUdFOHBaU0ltMTdUeVJPMDY1NzVqdFhFNFVFdTZfbnVuWi1zRUt2NHpRdGZzajA3UjMyMDFGSHBoOUFuRlhsTHpBelBwZ2RyNk9Lcm9ZbklUSXMwcjlVSm9Lb29jQzRzSlpUTHBJ?oc=5)
-- **Origin** · Company update: [Indian Origin CEO Caught In H-1B Visa & Covid Loan Fraud](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWElGbm45TDQxLUViMDF3WGVWaFRYTC1DUDJjUFQxY3ZTbmd4TzlnUElpMG1IQ3N0XzNDbG9iMXJuc3pjQVpYZFJCNjhtZk92RkloOXdBQVpuZWZTaHZURzVsWU1VTVY1My1Ha21GNjExWjJsRVlYU09ySHlBdjVTQm5kallLdWxOTzlRMkdFTktBbklGVGJn0gGcAUFVX3lxTFBmQlRqVWs5VDB0X0NCZC1vTEZyTDNjRkJ3YUpxMmdESE1oOUEzcW04N1ZWTk5uTlU1NmVhSjIzV3hES09FMEZGZ3FSN2tVSEsybi1Md0tpMFlodm9XTkRwUHpqZ00ybVRWalJXN1J2NXNJM2VyVnBVZGM2N29BcXBwemlzRjlFa3BhSnlJTXJDZThhUzlESFBNVk5LOQ?oc=5)
-- **Rain** · Regulatory: [Record Christmas Eve rain hits East Coast as Georgia dam breach floods homes](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZ1Q3FSMjVQeTRUX0xrZmpLSTVwUHRxUTNfZG9kWDlKZGNadXQ1QzV0WTRrUmxleU9SUWxscE5XSFVnYmU4SDlMU0EwclZuRjdiRGZRaEYyY0Q5NXFwbVJ3MmtBTTBCSVhCUG5jemtZZHJEeGZMdUk1eE5VTkJ2eWJjRWpRTW5WSmdYdnNXM21vRjNXdFhpZ3ktVzBocjhwZU9weFZJQktjeE5YOTRV?oc=5)
+- **Origin** · Company update: [Indian-Origin CEO Pleads Guilty To H-1B Visa Fraud In US; Faces 30 Years In Prison](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHZQS2VNNmxBTnBiRlBOd2h5eDFpek9VWDhIRW81WGI4OEl5bHEzMGlkUHFDUlFnM3lCaDZCM0JEWl9lYmdUZWRzbXVERFBSUi1oZXZaODhWZlliM19tY1ZNYjBkLWFwdEVNTVZOcHdwVVJMVzZ0dXlfX3dRTlY0aG9KNHZyOVV3Q3lQVVgtT1M4WWlzck5RWXJn0gGfAUFVX3lxTE5PQVBQOWFwLUMwZlBaRzljblN5U3dFLW0wVEJMTkpwMXZ2RmxpejBKeXpOSUFrcEVNYmI5YXBqSV9hWERpRllkSmxoUjRTTlgwQlF4NmtVaGVzcHcweEZzWVJYd2h6cVZNMTZrU0xJRjB3VzJRS2ZnSHIzbGhfVXdLT3IxQWZzOTJNNFA0cGN6LVF5b19KMEE4Vkd1RmJJTQ?oc=5)
+
+## Cross-Border Payments & Remittances
+
+### Cross-border payments / remittance
+
+- **MoneyGram** · Company update: [MoneyGram data breach allegedly caused five-day outage](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkpZRF9NcmpTYU1sT1UtNmdmZElOUjRrNGhad1VlZmlmQ2RjYWIyUllVQXY3ZHV4Wi10UE9qNm1nWncyRWJGUklOSXJkVjViZUNBTFdMdTZTMTcxRVNILTltZzhMbkhlV1dXdTU3SzMyT0RwdVNsUVNNMklmMExhQm1pZzhVTk5NTnB1Njhub2hoajBBSjlKUjd3RDZYaW1OZ0xJTkhGUHZtSmVYSWRJS3ZLdno1UXc?oc=5)
 
 ## Financial Data / Infrastructure
 
 ### Financial data / private markets / intelligence
 
-- **Morningstar** · Company update: ['I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right? Provided by Dow Jones 26 Dec 2026, 18:12:00](https://www.morningstar.com/news/marketwatch/20261226129/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-have-three-children-and-only-80000-in-cash-whos-right)
-- **Morningstar** · Company update: ['Should I retire to become a babysitting grandma?' was our most popular retirement question this year Provided by Dow Jones 26 Dec 2026, 15:10:00](https://www.morningstar.com/news/marketwatch/20261226120/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year)
-- **Morningstar** · Company update: ['This keeps me awake at night': Could rogue AI agents empty my bank account and life savings? Provided by Dow Jones 26 Dec 2026, 18:45:00](https://www.morningstar.com/news/marketwatch/20261226136/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings)
-- **Morningstar** · Company update: [3 reasons this is a great time to buy stocks - and 3 stocks that insiders love Provided by Dow Jones 26 Dec 2026, 17:10:00](https://www.morningstar.com/news/marketwatch/20261226124/3-reasons-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love)
-- **Morningstar** · Regulatory: [ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 15:27:00](https://www.morningstar.com/news/pr-newswire/20261226dc26435/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit)
-- **Morningstar** · Regulatory: [Build-A-Bear Deadline: BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit First Filed by The Rosen Law Firm Provided by PR Newswire 26 Dec 2026, 14:40:00](https://www.morningstar.com/news/pr-newswire/20261226dc24534/build-a-bear-deadline-bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-first-filed-by-the-rosen-law-firm)
-- **Morningstar** · Regulatory: [GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit Provided by PR Newswire 26 Dec 2026, 15:01:00](https://www.morningstar.com/news/pr-newswire/20261226dc26439/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit)
-- **Morningstar** · Company update: [Gifting $19,000 tax-free sounds simple - until family expectations and strings attached get in the way Provided by Dow Jones 26 Dec 2026, 17:56:00](https://www.morningstar.com/news/marketwatch/20261226125/gifting-19000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way)
-- **Morningstar** · Regulatory: [I'm the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of 'How to Win Friends and Influence People'? Provided by Dow Jones 26 Dec 2026, 18:15:00](https://www.morningstar.com/news/marketwatch/20261226130/im-the-secret-santa-for-an-unpopular-co-worker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people)
-- **Morningstar** · Company update: [It pays to book your spring-break flight now - yes, during the holidays - if you use this travel hack Provided by Dow Jones 26 Dec 2026, 18:38:00](https://www.morningstar.com/news/marketwatch/20261226134/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack)
-- **Morningstar** · Product release: [Jeep® Brand Launches 'Jeep 4x4 Around and Find Out' Marketing Campaign Provided by PR Newswire 26 Dec 2026, 16:00:00](https://www.morningstar.com/news/pr-newswire/20261226de26280/jeep-brand-launches-jeep-4x4-around-and-find-out-marketing-campaign)
-- **Morningstar** · Product release: [Lighthouse Power Business Launches Lighthouse Operating Base, With a Paid-Application Model and a 6 AM Standard for Small-Business Books Provided by ACCESS Newswire 26 Dec 2026, 16:25:00](https://www.morningstar.com/news/accesswire/1565300msn/lighthouse-power-business-launches-lighthouse-operating-base-with-a-paid-application-model-and-a-6-am-standard-for-small-business-books)
-- **Morningstar** · Regulatory: [MDLN Investors Have Opportunity to Lead Medline Inc. Securities Fraud Lawsuit](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamZxcDJ2SUNycEZLUUZHQ0JhZ3ZEeTZNYm5Fa1o1RXZmaEFqQk5qTldWczZBWlk3eU5DRlZrV0pDYndSWEZuLW4xQUd3OExpdkhiRzk2Z1JGS3JLVDhZY1M5U3FUWUlhZHQ0d1pmb1lSVm1uQkFrSUYtSnBVWWxpMk9UYm1GOVp5YTJkbDVCOGhqSjVKaVFPYVU4Z1NtZ3piN1ZRZHU2WjloTXBxYVUtRGdwOEE4T0RlazhzWi0xU1RtYU9nSHVaZ0c5d2JBcDJreDdv?oc=5)
-- **Morningstar** · Regulatory: [MDLN Investors Have Opportunity to Lead Medline Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 14:53:00](https://www.morningstar.com/news/pr-newswire/20261226dc24538/mdln-investors-have-opportunity-to-lead-medline-inc-securities-fraud-lawsuit)
-- **Morningstar** · Regulatory: [MNTK Investors Have Opportunity to Lead Montauk Renewables, Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 14:30:00](https://www.morningstar.com/news/pr-newswire/20261226dc24532/mntk-investors-have-opportunity-to-lead-montauk-renewables-inc-securities-fraud-lawsuit)
-- **Morningstar** · Regulatory: [Merry Christmas, Big Marijuana Companies - America Is Not Your ATM! Provided by ACCESS Newswire 26 Dec 2026, 14:25:00](https://www.morningstar.com/news/accesswire/1565037msn/merry-christmas-big-marijuana-companies-america-is-not-your-atm)
-- **Morningstar** · Company update: [My friend of 35 years is obsessed with other people's mortgages and homes. Should I end the friendship? Provided by Dow Jones 26 Dec 2026, 18:30:00](https://www.morningstar.com/news/marketwatch/20261226132/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-homes-should-i-end-the-friendship)
-- **Morningstar** · Company update: [New to The Street Show #786 Premieres Tonight on Bloomberg Television with SafeSpace Global, Roadzen, CleanGo Innovations and The Metals Company Provided by ACCESS Newswire 26 Dec 2026, 15:30:00](https://www.morningstar.com/news/accesswire/1565302msn/new-to-the-street-show-786-premieres-tonight-on-bloomberg-television-with-safespace-global-roadzen-cleango-innovations-and-the-metals-company)
-- **Morningstar** · Regulatory: [Portillo's Deadline: PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 14:25:00](https://www.morningstar.com/news/pr-newswire/20261226dc24530/portillos-deadline-ptlo-investors-have-opportunity-to-lead-portillos-inc-securities-fraud-lawsuit)
-- **Morningstar** · Regulatory: [TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 14:24:00](https://www.morningstar.com/news/pr-newswire/20261226dc26392/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit)
-- **Morningstar** · Company update: [The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart Provided by Dow Jones 26 Dec 2026, 18:00:00](https://www.morningstar.com/news/marketwatch/20261226127/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart)
-- **Morningstar** · Company update: [This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31 Provided by Dow Jones 26 Dec 2026, 15:42:00](https://www.morningstar.com/news/marketwatch/20261226122/this-new-2000-charitable-tax-deduction-is-another-great-reason-to-donate-before-dec-31)
-
-## Identity / KYC
-
-### Identity verification / KYB
-
-- **AU10TIX** · Company update: [Key facts: Coinbase patched theft bug; AU10TIX breach exposed data of 17,382 Texans](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb3JmbjJ6SWVpMjJTWFlPNlVfN2N1aUlpV29LdG1zSlhXY184eVl6azJ6bmN3NHFKV1c3YWx6UDd6aVY0R2lkNUlkSUNfV1VwVEFvZ1F5Qm4wS0wzZlJhZXNUcEY4VzVqN01oRjkzS1lNVjhLeTlpcjdlck51eVdZeEVCdlBnYU9CN1ZWNkJITWZBNGNkaXVQb1JrSkNJZTh1Z2ZCOGl0RjJXNHJ5TFpjRTZBRENCcEMwQ1ZlNEVKRGZ0NUR2cmY4N2I4T0EtTW5fVzdhdEdRU2tXOWM?oc=5)
-
-## InsurTech
-
-### Digital insurance / underwriting / distribution
-
-- **Coalition** · Product release: [Flushing coalition launches ‘One Person, One Dollar’ hate-crime fund after Jacky Liang killing](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY1dtc1ZRVV8tdUktT2p5TkVFWjFqU3RaSXdyRWJRbEhaVVpKa050ZmhtWm9fa215VEV5MXc4Z0djV3VZM05pbElLYzFHd0owRGFpeHlRNDZzb2pUXzd0Ul9ONlNfWVQ1b2xxcnRwWURUTXZFV2xrbGF5Q0t3RmhhZTFlYnRDN1d0bUJVMXJkRS1Jb2wtd2p1LTNSYkstSmprQzFET0ViclNKQ1pQQmdTTExHb3FsaUdiMGQxMG5oOXY?oc=5)
+- **Morningstar** · Company update: ['The house feels hostile as we age': We spent $35,000 making our 'forever' home safe for our retirement Provided by Dow Jones 26 Dec 2026, 19:58:00](https://www.morningstar.com/news/marketwatch/20261226141/the-house-feels-hostile-as-we-age-we-spent-35000-making-our-forever-home-safe-for-our-retirement)
+- **Morningstar** · Company update: [100 Days Until the Salt Lake Temple Celebration Begins Provided by PR Newswire 26 Dec 2026, 21:26:00](https://www.morningstar.com/news/pr-newswire/20261226dc26755/100-days-until-the-salt-lake-temple-celebration-begins)
+- **Morningstar** · Regulatory: [CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 22:52:00](https://www.morningstar.com/news/pr-newswire/20261226dc26407/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit)
+- **Morningstar** · Regulatory: [Combining Aesthetics and Practicality in Modern Pergola Installations Provided by ACCESS Newswire 26 Dec 2026, 20:30:00](https://www.morningstar.com/news/accesswire/1565304msn/combining-aesthetics-and-practicality-in-modern-pergola-installations)
+- **Morningstar** · Company update: [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? Provided by Dow Jones 26 Dec 2026, 19:15:00](https://www.morningstar.com/news/marketwatch/20261226138/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-justify-splurging-on-business-class-travel)
+- **Morningstar** · Company update: [ISEE Hair Wear Go Innovation Journey: How the Brand Makes Wigs Easier to Wear Provided by ACCESS Newswire 26 Dec 2026, 22:00:00](https://www.morningstar.com/news/accesswire/1564959msn/isee-hair-wear-go-innovation-journey-how-the-brand-makes-wigs-easier-to-wear)
+- **Morningstar** · Company update: [Kedem Pergolas Explores New Trends in Outdoor Space Design Provided by ACCESS Newswire 26 Dec 2026, 19:20:00](https://www.morningstar.com/news/accesswire/1565303msn/kedem-pergolas-explores-new-trends-in-outdoor-space-design)
+- **Morningstar** · Company update: [LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1, Progressing Toward ENGINE-0 Test Preparation Provided by ACCESS Newswire 26 Dec 2026, 23:00:00](https://www.morningstar.com/news/accesswire/1565251msn/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation)
+- **Morningstar** · Company update: [My daughter, 39, earns $115,000, lives rent-free - and has $30,000 for retirement. Is it too late to catch up? Provided by Dow Jones 26 Dec 2026, 19:30:00](https://www.morningstar.com/news/marketwatch/20261226139/my-daughter-39-earns-115000-lives-rent-free-and-has-30000-for-retirement-is-it-too-late-to-catch-up)
+- **Morningstar** · Company update: [Rethinking Outdoor Living with Custom-Designed Aluminium Pergolas Provided by ACCESS Newswire 26 Dec 2026, 22:10:00](https://www.morningstar.com/news/accesswire/1565307msn/rethinking-outdoor-living-with-custom-designed-aluminium-pergolas)
+- **Morningstar** · Regulatory: [Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY Provided by PR Newswire 26 Dec 2026, 21:45:00](https://www.morningstar.com/news/pr-newswire/20261226dc26404/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation-skhy)
+- **Morningstar** · Regulatory: [TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit Provided by PR Newswire 26 Dec 2026, 21:33:00](https://www.morningstar.com/news/pr-newswire/20261226dc26356/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit)
 
 ## Investment / Brokerage
 
 ### Retail & institutional brokerage
 
-- **Gemini** · Product release: [Google launches Gemini Helium AI model with faster coding and over 40% lower token usage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUhuMGsxSHNpNDVOX3NNWGUtS2dILU9QbkxCSndFVXNwd1czc3FrTHRnNnJlTUh2VVNhMkhVY1NhS2lib0RQcUcxSUFkVlZmeHlSUzJkQ0xfajdpYWpLUnZ1TzAyNUJoVVNqb29lZ29sMVBnYVRsbXNQMk85RnNXdFMyOHk0QXJZM1ZXRmFMMC1tNW1uYzBfWndVM2FvLVMzb2pmQ1VZSG0?oc=5)
-- **Webull** · Product release: [Webull launches brokerage services in Italy to expand global reach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmhteTViTDZFSVg5RkdKRHNFM0hjQ2JFTGJRSXVKTENIbTU1dlZJaTlPYmNUR1R3NjMwaTFDTmZVTlZuYVp3bWRSa2d1dnE0bE9GcE5wUjZ4Zlo5NVpFZ0dNenJrbVNwV1NtX0NfRms0NGxJbFV4Q3RkQndlbTlQdVdScjNKcTJoeWttMDR0RUR2RTlRS3RKQURRbzZnOWR0RWl1bkJuLVJqbUNKSFpsWUxRS3RQVWpM?oc=5)
+- **Coinbase** · Funding: [Coinbase’s Christmas Day Security Breach Raises Questions About Crypto Exchange Disclosures](https://news.google.com/rss/articles/CBMifkFVX3lxTFBrb0FqR0xYS2p1QW9mQjJoNWhmRmlkRDg0bWpzU1JVenhFa3N1MmlTWjhFa1JFU2lLUjNCQmp5RnJwRm5PMElwZjZGcHVWeXBhenhVT1RjQ2xtaGJfMTlyVHc0dDFzV2tLNHNDYktnRVQwZ0MyNk1QS3ZtVENIUQ?oc=5)
+- **Stake** · M&A: [Sixth Street Completes Majority Stake Acquisition In Monument Re](https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWVGYzBtSVl4SWZEd1dPbk5zd3d0c2dGMVRkRHFhd3c5UTF2Q1pHMUpCczBaRGNINXQ0UlBKQVVQc3RKNW1oU2dKOTJYclpTZGt4Q21HUkdwQlFHYjJKdXBETzdPaVFlcVIyamhKSnZBMEtqWS1Xci0xWWhieVduR1UxdV9vdXFaS1ZRNg?oc=5)
+
+## Lending & Credit
+
+### Digital lending / SME & consumer credit
+
+- **Branch** · Regulatory: [Saudi tourism businesses face 10- and 30-day correction windows under new licence rules](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVWJKS25BUjJiM2Y2Q0Y1QkFUUmhZbWJicFJQaU8wMzg0eWx4Mk9ERUk0YlJGTkstSkUzaFR0X0lWT1FBNGtxVlItMzd0MGJSZkp5TXpCNWtabmR1ckNXOGx3dEVCVFlxVTkxNWg4QmFZaFg5UUpmcERNWDlaQnAwamxZVlQ3R1E?oc=5)
+
+## Payments
+
+### Payment gateways / PSPs
+
+- **Block** · Regulatory: [Block hit with a $964 million fine for Criminal Bank Secrecy Act violations](https://news.google.com/rss/articles/CBMivgFBVV95cUxQV3VfZnVvU01WSlBiMnUyNXY1LTQ2RHJ5bXlkN1JEOXdDb0xwVnZuc29vSk5ULUY0MGs2cjIzTHQyTzVuRk02WTliTmhCaGNWc0dxTjQwenlZejQ2WGU1akRiWW4tREtia2lPS192WWxJWUxjNU1oY0otcXZpM0dSbnVJeTNNeEVITTNCTEY3dDV2bHI5SWV3SGV6WWE0dG50RFpIWGlxU2hqRTU1bFNFdjAzbmpPal9EUlB6OWJn?oc=5)
 
 ## Payments Infrastructure / Merchant Commerce
 
 ### Networks / acquiring / POS / orchestration
 
-- **Mastercard** · M&A: [Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmpDSEN6UzBzeUpILVFoY2o5ME1wNWtBbjVudHRIc2N2RGhiOGVWNlRXMDJHTXVPWW1fZnpNMFgySGtnWnVEYS1yWURkaHJROWx6cEg4aU5rWG55SXdLckk2cEs1V1RJUlpQekIwX0l0UzlES3lfdFFfdmFjSWNGMzRQVC1iOHRHQkg2MDFseXVoclUyazJCbW1rRy04ckNiSEE?oc=5)
+- **American Express** · Company update: [Bodyguard Sues Amex CEO for Alleged Antisemitic Remarks](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNjZ0Q2ZYbkhQSll2c18zZFF0bGg1YV9PSE03dHk5bDlrTUF4Y0dCeC11R2x1T0hyUGZaREtQR3Itc0dTeG1YUExKRTFwcWw0aTJISzg1OWRNam92bFFOQXZsb2NIeDJ1S1k0dzdCSGV2dl9WbV8yelNBQ2QzQzRwWFZKZzlxS19qTmd2eTU4a3hHR1A0X1Rn?oc=5)
+- **American Express** · Company update: [Deny First, Investigate Later? American Express Defends CEO Stephen Squeri as Racism, Antisemitism and Sexual Harassment Lawsuit Draws International Attention](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tWlZmOWJfMXd5eDBaZ1Z1UmNxTXRRQlRuN2RZSFUwcXNVNEQzTVFyeHFEaERKQlZoYWFZ?oc=5)
+- **Mastercard** · Regulatory: [Lost driver’s license card and Mastercard.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZTy1BcDUxQm1lT0JFcjVHWFRscUY1a3lNWFlTS095THBpdXAwNmNDOWVXTnBXLWNqN19sRnF6RVJhdVV3ZzVIcXRZRGk3T1EtRll3OWN4S0ViWlRQWkdWMEFwbkYwQjE2anZJQ0Ezckp5OW82aWc?oc=5)
+- **Mastercard** · M&A: [Mastercard Completes BVNK Acquisition on August 3](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2hzN19aMnhDRGdpc05DNGpXemlXT2tOaG1UeHZGR0FIMVNUZ24yT0JhMldNaEhaTWoxNTgxZWgtS1U5Sm1MMjhlMWtUMENqOWhXM1pkZWJIUjFJS000c0s0c3pQNVVHVWZpbjV5b2gySktjcU1XS3ItTFJaZjAxNWVLRUJNbFFNYzBYeW1Gc1FkVFhqQ3dST2ZvQnZ0ancyY1pFZXZOX1I1Z3RhUHRleQ?oc=5)
 
-## Vertical / Industry-Specific Fintech
+## Wealth / Wealth Infrastructure
 
-### Vertical embedded finance
+### RIA / advisor / portfolio / alternatives infrastructure
 
-- **Point** · Regulatory: [THE MONEY WAS NEVER THE POINT – AT&T’s Three Breach Settlements And The Security Program You Now Have To Build](https://news.google.com/rss/articles/CBMihAJBVV95cUxONlRQSGZ0MTB2blBuZl9pWmNjTUdyS3VGNTVSTDZtVGp4WDN1ZlpieWVMalJPR0xXM05pMUJNbTFwUnV3TzhnQ3pNRU5FSmtORG51ZlVVY29yaGxLbFFaenF5bEtwRmZ2czg0cmV1WmdmZGlXc2dMZTF4UXBLdEJfenVBWWxlc0JWMFU4SXo5dS1mc0xsWmpJdXA0NnAycEphLTBQZWhDV1lKOE5pMlhQdUhuZWs2TW5IUmtaMm52SEVxZ0xHLTJWb1FNYUx4b2dlRVdLaldyYUxyY0NSQWFKYVIwYXVQVzZEZlBBLXpEUXRTWXN1Vk5fOEpBeVFwaFo0eDk3Tg?oc=5)
+- **Vanilla** · Company update: [Kellogg Class Action Says Bear Naked Granola Doesn’t Contain Vanilla](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT25Ua25rNS10Ukp5ZlpKYXBqczBuT2Q5ZUN4RzJWV2ViR0hiTGNzTmRzcnJZS0hXdHQ4M2ZWamNpT2p1RU56bG5TNkFrRkFQOUpNMFE3RXczVjVyenMxck9LcXJNTXR2LW44bVNOM1JsNFZZSU9INGxfWHZuVlNqM0FOZHE1UXdHQ2Uzc24xQktBTHhzOUJUdTVzZ3doMnB3M2JhVHNTQ1I2M1ZXeXNGUHhwTHFUTUJYZHMwOENGaFQ5WWNVdW9FdlJ2bkREc1NpTllmZTZn?oc=5)
 
 ## WealthTech
 
 ### Digital wealth / advisor platforms
 
-- **Public** · Funding: [The CDC's measles plan is a start. Now it needs funding and teeth.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5)
-- **Public** · Funding: [USA: 68% of Chicago residents oppose public funding for Bears stadium project](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1RLcGFEeHgwSklkV1J5d2otMnBLN2pxUU9YMGZFd1ppRS1McjZPR21idnVsaldxSGlwQ1c3LTM0V1lycG02bnBDYzVLcGpWRkItS2N1Y0gxYjg2QjF3TG5BNkk2azF2XzhkcXhnVTJsWUhzZ1lVajByTTJXRlJLclRZWlJHQzR2cmFJSWtUUnhBWXY0Q2xmaDZRQ0lMLWs4WG9IRGNkRzl6RmdoRW9Z?oc=5)
+- **Public** · Company update: [Minnesota DHS whistleblower’s 88-page retaliation lawsuit now public](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnNVTU51TlNFLUFFM2hLZ0dYMzNWNW9ucHhfdUdOOUlVa1QyNjBqcmtrQkZ4cE1VVkRPN09hbDNRSW15NlMxVEtjQ0JYeVJaTE5vX3BQVWZyUFNfd0dIU2VZclFianUxWFprYjY4SVRWVmpnNjRlQ01OUW8xakpNUmNmWlNBbkxRMDhmaWRUVE9jYk5xYWh4MU9mNDNHTDdGbFpiMmxPUQ?oc=5)
+- **Robinhood** · Company update: [Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMG5KSVBsLVFuckdEbHJqaTBBeWN1elB5bVd2WmhPY0VPRFNXQ0p4WWxHX2dnWjkzMGl3dTNxcFV3bnl5WnAyODFyRjZBSFFsakpuY0xya1dVc0lTR2diWXIwYXluRDNsa29nNzIxaDUzYkE1UFE0YWUzZHFmaEFRY1YyWXZpSlRSaWlWWlRjbzA5Ul9ueEoxSml5WDU4THc5Z3VlWHAtMDhvem1zNHdZNXNYVzZpcGZBMzhkdXlmV3NOdw?oc=5)
