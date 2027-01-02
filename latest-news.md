@@ -1,114 +1,109 @@
 # New official company updates
 
-## Accounting / CFO / Finance Automation
-
-### AP/AR / spend / close / finance ops
-
-- **BILL** · Company update: [Why did Trump veto the Pechanga land bill? He cited the border wall lawsuit and the tribe's wealth](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEFCc1A4TzBHSkh2TjZPZVZZUmRUTlZpb1BqSjh1U1VWdG5ybFpGUllEazJEVlJfV3NDNFowNDZPd0JlNUdTcnp4bkVMbXdUc3JxZ2F4aHRwemk4cjhfSE9KVS16bVI1MXo0M2xNUWxsS19sVlQ4TFpVSVlGMHplTV84U3EyeWNEWi0yVUN3MXphZVVGLXhWSmtJTlB1M0RvQkpYaUVMcmRvSXFEU01HN3ktZkQ?oc=5)
-- **Xero** · Company update: [Xero (ASX:XRO): Payments Expansion and Billion-Dollar Buyback Reshape the Growth Agenda](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmpVY05lalByRFJjRmhka21aVGhfUEhyMkdnWXMwT0dvd2ZTNWZzcWpRTzg2Nk9aNUVNQ0F1WU1icVVtSURMWk9WT3phY29YLU5pSC1VT1NLOWN0Ymx0b2N4RnNQQlUxSHFUNE9IbUI1NDhWT1NkNm9uaVROcHR0X05tSmIwZFVSSzNzb2FyVXlUSWh0Q05VZTVydklmMnRsRE9jWThwQjdzcUVqN3lRUVRmb1RuN3VUTGNuX2YxYi1yUjdUbmtvOEd0Tks?oc=5)
-
 ## Accounting / Tax / ERP
 
 ### Accounting / ERP / tax compliance
 
-- **Wave** · Regulatory: [Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actu](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFd3bDF6UlJ4Yk9HTXRpR3VVM29IY25vcEZIb3lVVXNVZ1NDdHdaM2wzN081SWJ0ZzZEN3UyRXJFeVAyR001WG5mX0R0UHFlNUl2MlctVUVaemtWYjRwUlAwS3lzTjZDbFZvYm12aXhva0V5NVdMbHU1YUtGcFkzaFR3NWpUQ2s4LTBGenhzTFlINjZjUjdiMi1fdERqMnFfMWRtTUU2dVppSHZpTWoxZW95NWNwa2J3ZFJTNlVPbUtsbUFVMW1vcWhpUldOWFNMdXowNHhER2Z4MmVaZnhNVmtwTmNzM01hWmFYaVZVcDZISE5QU25XNW9wZVd0S1U?oc=5)
-- **Wave** · Company update: [Larry Mestel - Founder and CEO, Primary Wave Music](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjbzA4eDZzNTRuaElSRWRWZmFMS1JEVENBaWRLYU5YNmZJMWVFbEhmaG8wS3Z4b2hvQ2RJeDA2ek9KR2stMng0?oc=5)
+- **Zoho** · Company update: [Zoho Data Breach: Hackers Compromise Employee Accounts, Copy Customer and Invoice Records](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk4taFBaaUt1ekZncWoxSldXY2V1VHZjTDZXNjU1UnhSRWpqX2E3RnZMc3FGdEVOXzJkUTRQSFNYYkZFT01oMTQwd0pmd1VUX2FkY1A3a19acV9PNVJIV1BjTzMxTWJwSkV5cHZZZnRCOHZpdm5pYTJiMFhIVnNpNXVqQlA?oc=5)
 
 ## Asset Management Technology
 
 ### Portfolio / fund / alternatives infrastructure
 
-- **SS&C Technologies** · Funding: [SS&C Technologies (Stove Tokenized Stock): Funding, Investors, Team and Key Events](https://news.google.com/rss/articles/CBMidkFVX3lxTFBQUV9ZaktObDFESlowR1FwMVJZMkthb01uQzRkLUNQcGJ2T2ZwOTViMFA1OS16TGVONXJDMTA4NEhSNzhBWDQtQ0VoVlR5bV9DQ3UzSDFaQ0FCTmt0ZFFDYWVQaUhNcFFmNHM5eU1sZjRza01NRUE?oc=5)
+- **Juniper Square** · Company update: [Aduro Advisors - Private Capital Fund Administration](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sYXMtaElUcG5HZXRYT0ZGS25nVUg3Tm5fU0RQZGlwNHdNY3VidkpUbUdabGd6ZjF4R1pGQkFNekJzdnpqb29vS2VB?oc=5)
 
-## BNPL / Consumer Finance
+## Banking / Core Banking / BaaS Gap
 
-### BNPL / point-of-sale credit
+### Core banking / digital banking / sponsor banking
 
-- **Tamara** · Company update: [Circle Names Tamara Schulz Interim CFO After Fox-Geen Resigns](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEtMcFYybEZiUzdHZXdUR0tPSVhhSGdCNnU0a2RZek5jLUtXa092dkN2S1UxWHdsOUMycnZ5NVBBU1djTUNzU0dXN1FXNmpjNF9IYnFRRE1ZWUllVVFvVE9NMWtTUlJPZWVlcnNqbE5HYXdtU2dvQmhzWEhRUktPSjVoenZkSjhxdXlQTnVGRXhONGJuWmoxWXdvSDRidUo3eU95cTBOX2dHQ0tQamU3Yy13UQ?oc=5)
-- **Zip** · Company update: [Bed Bath & Beyond Zip Code Class Action Settlement](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmUtZVQyZHlyRWFManNETnZOWlVDVmtSdFRkbmMwdy1NV0U3SUIxcGpoSDBjWEUxMW85U0JQcERSS044THI2WTRMdV9pRFRTZkhtTW5oNm9SX1ZETHFrLXUtY3dkUHNpaGhYdDdibE5lWEVMRGpycmtrY0RoaWFMRHM4TWpWb1pxb3VoWmZHaHAwZS12WW81YzZtVmRFQ3hnTjJpQlE3cUhEbTVaWHZ3TWtB?oc=5)
+- **Lead Bank** · Product release: [RBI launches four digital initiatives, replaces 36 Lead Bank Scheme portals with unified platform](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaUlBOEhWbHRNcUdwQzBCVnVSMlpWb1NkMmw3X1lZc1hRNnpwWThjbjhTRk1iYV94LTFmbnVRUkNXOU5EZzd3ajhORmVqQm1HRG5RZmE0YWVRLVQ5S3ZiUjdWQS1kaGliNHhhNzJpV2plRVc5a2pQeTJIS2xOT05IM2NIcXZuZ3VYMHJzQXpBQXp4LUhvSWJQQjZ6WnB4b0poYTJGdnJKZW4wOFp2NjlkR2xqWHhBTjhib3lfdlpldHg0YkxDbUNXUWVGS0JEMkotSjNnREVpWkNReFdjVTg4?oc=5)
 
 ## Banking Infrastructure / BaaS
 
 ### Core banking / BaaS / sponsor banking
 
-- **Unit** · Product release: [Key facts: Thales unit launches 6 IRIDE SARs; Luna 8 sales to gain; targets 9%-10% cyber](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa2ZuSEdBRnQxTmRxZlBiRXVlUzc0Y1dsMkNRNE85N2xXakdncnZ5Y3RSR1ZvX3ROcHB5M0pYRWdzVmhMdVlEX25CQ0gwY0g0clpETkVPbHF1QzZWbVlQT005MTRvaGduVk1SME05cG16djB6bzVycXhWQXFHTlBBTnlVWURmT2gtcG1DRDNiNTFVUzZpVFNvMVBXaThHYlBLb1loVW44amY0UFV1UjIzZ0hkUkNKT1czYlVZSFFWMGU1TXVBSWdRUG50RjV0QlVDdjA2VkVmQWVaWllXZnc?oc=5)
+- **Unit** · Expansion: [Progressive Party Calls for Halt to Cheonghae Unit Expansion](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjgwWWlKYl9FRV8tV2Rna2V6Ukl1TXRhR2pxUWg5cXJLU1d6MWhLVDdkQW15cm5hU0pyNHFUUE9BaWFFb0pWS0xKdnRKclpfWlI5T0h1VU5JdTE3TEdDWFAtaVdmSXRQR05BSDhQdU9MaVBzdEFvRE90ZHBrdHpxa0R5eG8zdmtl?oc=5)
 
 ## Capital Markets Technology
 
 ### Market data / trading / execution infrastructure
 
-- **ICE** · Regulatory: [Senate Democrats Blast Trump’s Second Lawsuit Over Connecticut’s ICE Law](https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3pjRXZsWFZxNG1YM2ZUVjIyY0tBYld1c3d0YklIdkhZa0c1UEJkT3p6enVWaldwWGVYdXdtbUpwS01DNnlzbkdqX1NXNGNNN2phVWk3b2d4ZUtoZUo2bm9KVmVtcDJieTd6SEJua255NVVobHNiSXA1UTdBVXFHVnF0Y1p6cW9XMGNyQlgtMm1kem9ybjBTWTVKSTU?oc=5)
-- **Nasdaq** · Regulatory: [Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline](https://news.google.com/rss/articles/CBMitgJBVV95cUxPdml3YXdnZU15UDhuQVVpbTlMeXkyNGUySFlGOGw2MmpjTVd1ZTlhOXcyLWxTMUlEd2gtWVQxeEttYzVSTEtLZE1GZFpPZ0FDNUNpMm5KbTlHVG9xZEFqcDk3Q1ZJT2x5dlR3Z0l4b1c3LTE0enpwR3NMaEM5YVNvQ0NLLU8wdW1uRGVlNDAyQTIweG04eTdQS0NEZFBDNWNXRmtmcndtZjhVS1hYdE1jT0x4Wm1yMWFlVDdBeDlhOTd1LVBTbTdTRWJBbWg1X0RsdXd0WExXMjNZb0x3TXlCcGc2TVpLSUNIM0VqdXZjTUtPT0lkWTFvWHcxRExVS1plWHFoXy1aVG52aHQ0bG8tbE5qbWVUc2VKNXNtX3ZvV3ZFa2Z4OFp2ZGdQSWZQd0JuS19wSVdR?oc=5)
+- **Bloomberg** · Product release: [US Launches Missile and Drone Strikes in Iran, Trump Says](https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5)
 
 ## Consumer Finance / Financial Wellness
 
 ### Financial wellness / EWA / budgeting
 
-- **Origin** · Funding: [Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5)
+- **Rocket Money** · Company update: [Personal Finance App Rocket Money Settles With FTC Over Inflated Savings Claims](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWtoUlZudVRJSTExdFFweGZHVDg0LVdvMmhubEgwQ0pVYjUxT0VNTWhITW5vV2dTVzBIczlWbi1YbGVfS1RUdGUzWUlibXRnLTV6eWluR2lDLUNVYkZ1X1puNlU2RUZ2MU1rWWx2bHRnb2NYamUzdFdwVk8wcVAwOXgzUGVadExNc2RVdXJ2cVE0eF9lMWt3bWs2dFpsb1FzbGJNMHRfVFE4ekRfNHB2THVfU3B5MkJLLWhxUlJjMU1nODc4TDM4X0djaW5MUHk5SmdNLXJxR1Z5b2t0ZHdTM3o4Yng?oc=5)
 
-## Financial AI / Research Infrastructure
+## Crypto / Blockchain / Digital Assets
 
-### Financial research / AI / alternative data
+### Exchanges / stablecoins / custody / blockchain infrastructure
 
-- **Fiscal.ai** · Company update: [AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV05NblVEZndXX3pRcEtoaTBTU1k3OHFxS0YwUUJYbWF4WDRqMV93SENZWHRLQ19tcmhYeVJkSTVfUVR3V2xPU0dtWUQ0TlA3Qms1WFRlNFRGNGxnWVNadk5WTXg2UVRJNnVtTUlqMVpHTklGYnA0Y0hHRjdPbDFseUpnRmVabE8yc2c?oc=5)
-- **YCharts** · Company update: [Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and What I'd Pay for the Stock.](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnB0U2phdHJ2NnVubmZFR1VMa2Y0RnQxb0gyWkJjR2VxbldHSXJBOXNOM21XSjdKOGxwNy11bHljLV9Lem1wSHltNm5rVXY0ZGZQTTh3SnlLeDY3ajZDZzZFSWhKcmpETWZwaGlaYTNHUTlOOERQVE03UHdDMmxxMlJMS0ZLWXhCX2stVnhvVm16U3I2Tm5iZE1fOU9QWXFCb0VFblFBRF9hV0NUSUNsUHducTZVR1Vtb0prLW1Fd1B1SWhsbGRJUF9sV0FTaGlYajNicmFaUEQ0NE1pdzVHd3RkQVJoSHJpUldwcGVCcVVOdw?oc=5)
+- **Binance** · Company update: [Chainalysis 2026 Crypto Hacks Hit $10B With Binance Breach At $6.4B](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVB0cmlLLWVxYnBIVXA2WE5RTlFlcUFrT3NDaGV1Z1lMTWlWZWpnV3FjN3BrSEVsZnNIeGFPTnhqVjF6Y0lwRDB2bllrbGZwcjNyYUIzMFg4SFlTcUJKaHFSVkJ1eW1samRmRmV0TWVpTFFKVTJuR1hpc0ZvbnFDWmVRNHhHcmplRTZFdWdsek52S2RyVUt2a3ptWlFVWDJ1OVN6bDdUc2E?oc=5)
+- **Ledger** · Regulatory: [XRP Ledger Clears Quantum Security Test, Awaits Validator Approval](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSUljY2djQVNUR2ZHeWI0MUgxQ014OW5nYWljNDhYeldIV3V2T1ZxY3M3UFpEbmt1WTVBc2F3N0pZZW1RQmFaalczZDdJcm96dUh5aFpralFHQWtyY3VPSzhPWS16eVcyMnZlWWlzd2xGR3UtbWJBVE1WZi1yelF2bTBWU2JJLThJcXlQdEhVTzkxVDI3Q0pSOXJ6RzZWOWZBdmdBcEZYcTgwbzVJWjJpNXZ3c2NOaVNGSVRNb05nelJTZU0?oc=5)
 
 ## Financial Data / Infrastructure
 
 ### Financial data / private markets / intelligence
 
-- **Morningstar** · Company update: [After Unprecedented Weather Delays that Postponed the Rose Parade® to January 2nd, The Donate Life Community Invites Everyone to Watch or Stream the 2027 Rose Parade® Provided by Business Wire 1 Jan 2027, 22:26:00](https://www.morningstar.com/news/business-wire/20270101612902/after-unprecedented-weather-delays-that-postponed-the-rose-parade-to-january-2nd-the-donate-life-community-invites-everyone-to-watch-or-stream-the-2027-rose-parade)
-- **Morningstar** · Company update: [Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine Provided by PR Newswire 2 Jan 2027, 00:00:00](https://www.morningstar.com/news/pr-newswire/20270101cl28580/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine)
-- **Morningstar** · Company update: [Dow Jones Top Company Headlines at 3 PM ET: FAA Inks Deal for Stake in AI Technology Contractor | Meta, ... Provided by Dow Jones 1 Jan 2027, 20:15:00](https://www.morningstar.com/news/dow-jones/20270101861/dow-jones-top-company-headlines-at-3-pm-et-faa-inks-deal-for-stake-in-ai-technology-contractor-meta)
-- **Morningstar** · Company update: [Dow Jones Top Company Headlines at 5 PM ET: FAA Inks Deal for Stake in AI Technology Contractor | Meta, ... Provided by Dow Jones 1 Jan 2027, 22:15:00](https://www.morningstar.com/news/dow-jones/20270101899/dow-jones-top-company-headlines-at-5-pm-et-faa-inks-deal-for-stake-in-ai-technology-contractor-meta)
-- **Morningstar** · Company update: [Dow Jones Top Energy Headlines at 4 PM ET: Oil Prices Rebound As Trump Weighs Renewed Iran Strikes | Xcel's ... Provided by Dow Jones 1 Jan 2027, 21:15:00](https://www.morningstar.com/news/dow-jones/20270101873/dow-jones-top-energy-headlines-at-4-pm-et-oil-prices-rebound-as-trump-weighs-renewed-iran-strikes-xcels)
-- **Morningstar** · Company update: [Dow Jones Top Markets Headlines at 3 PM ET: Markets Cap a Tumultuous Year With a New Bout of Uncertainty | Oil ... Provided by Dow Jones 1 Jan 2027, 20:15:00](https://www.morningstar.com/news/dow-jones/20270101860/dow-jones-top-markets-headlines-at-3-pm-et-markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-oil)
-- **Morningstar** · Company update: [Dow Jones Top Markets Headlines at 5 PM ET: Markets Cap a Tumultuous Year With a New Bout of Uncertainty | Oil ... Provided by Dow Jones 1 Jan 2027, 22:15:00](https://www.morningstar.com/news/dow-jones/20270101898/dow-jones-top-markets-headlines-at-5-pm-et-markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-oil)
-- **Morningstar** · Company update: [My husband has two kids. Should they get a share of his $650,000 401(k)? Provided by Dow Jones 1 Jan 2027, 20:30:00](https://www.morningstar.com/news/marketwatch/20270101110/my-husband-has-two-kids-should-they-get-a-share-of-his-650000-401k)
-- **Morningstar** · M&A: [RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics Provided by PR Newswire 1 Jan 2027, 20:00:00](https://www.morningstar.com/news/pr-newswire/20270101ph27359/rxwellness-spine-health-begins-national-expansion-with-acquisition-of-olympia-chiropractic-physical-therapy-adding-four-chicago-clinics)
-- **Morningstar** · Company update: [STATEMENT FROM BRENDAN DASSEY'S ATTORNEYS FROM AND JUSTICE FOR ALL Provided by PR Newswire 1 Jan 2027, 20:51:00](https://www.morningstar.com/news/pr-newswire/20270101cg28573/statement-from-brendan-dasseys-attorneys-from-and-justice-for-all)
-- **Morningstar** · Company update: [Subscribers: ICE Canola Not Available Provided by Dow Jones 1 Jan 2027, 20:14:00](https://www.morningstar.com/news/dow-jones/20270101859/subscribers-ice-canola-not-available)
-- **Morningstar** · Company update: [Super Ego Holding LLC Announces Agreement in Principle to Resolve Class Action Litigation Provided by Business Wire 1 Jan 2027, 20:00:00](https://www.morningstar.com/news/business-wire/20261230384025/super-ego-holding-llc-announces-agreement-in-principle-to-resolve-class-action-litigation)
+- **Morningstar** · Regulatory: [CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTm1MSVJ5TmFWUVBTS3ZDQTRNQnZaVFc3a0hMNHFlYTlLSlJVOFFmSWVMbGRXQjJaZm9wSXBSN0pnVnMyQW1rY294NzRFc0lJcGJVbjhQRmhxX2RVdTE1SXA5OTFPbHpaSDA2SnU3R0ZFYmxEV0lTZ1pJSVJmSXVCbTJ1YVhBb2JJUHhNRFFWaTNDQ0xCQmlDQkFMUTF5eVFYbEVDS2xmcElSVGwyWDR5cm83QWZOcU9mZWY4bmZaZUZmem1KT28xWUFqU1VZU3JFYnF4YjB0WQ?oc=5)
+- **Morningstar** · Regulatory: [CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit Provided by PR Newswire 2 Jan 2027, 04:40:00](https://www.morningstar.com/news/pr-newswire/20270101dc28584/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit)
+- **Morningstar** · Company update: [Dow Jones Top Markets Headlines at 7 PM ET: Markets Cap a Tumultuous Year With a New Bout of Uncertainty | Oil ... Provided by Dow Jones 2 Jan 2027, 00:15:00](https://www.morningstar.com/news/dow-jones/20270101944/dow-jones-top-markets-headlines-at-7-pm-et-markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-oil)
+- **Morningstar** · Company update: [Ecer.com Advances E-E-A-T Strategies Following Google's December Core Update Provided by PR Newswire 2 Jan 2027, 01:30:00](https://www.morningstar.com/news/pr-newswire/20270101cn28560/ecercom-advances-e-e-a-t-strategies-following-googles-december-core-update)
+- **Morningstar** · Regulatory: [Foxit Provides Update on Cybersecurity Incident; Investigation Identifies Additional Affected Services Provided by Business Wire 2 Jan 2027, 00:14:00](https://www.morningstar.com/news/business-wire/20270101193880/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services)
+- **Morningstar** · Company update: [Global Times: From Malaysia's new rail link to Brazil's hydropower plant, Chinese-backed projects serve local communities Provided by PR Newswire 2 Jan 2027, 02:52:00](https://www.morningstar.com/news/pr-newswire/20270101cn28593/global-times-from-malaysias-new-rail-link-to-brazils-hydropower-plant-chinese-backed-projects-serve-local-communities)
+- **Morningstar** · Company update: [Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality Provided by PR Newswire 2 Jan 2027, 02:59:00](https://www.morningstar.com/news/pr-newswire/20270101cn28594/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-turn-middle-east-ai-ambitions-into-reality)
+- **Morningstar** · Company update: [LiberNovo 2027 New Year Workspace Refresh Provided by ACCESS Newswire 2 Jan 2027, 02:00:00](https://www.morningstar.com/news/accesswire/1565653msn/libernovo-2027-new-year-workspace-refresh)
+- **Morningstar** · Company update: [Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran Provided by Dow Jones 2 Jan 2027, 02:26:00](https://www.morningstar.com/news/marketwatch/20270101115/oil-jumps-in-offshore-trading-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran)
+- **Morningstar** · Company update: [Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran Provided by Dow Jones 2 Jan 2027, 00:57:00](https://www.morningstar.com/news/marketwatch/20270101112/oil-prices-climb-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran)
+- **Morningstar** · Company update: [Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran Provided by Dow Jones 2 Jan 2027, 01:16:00](https://www.morningstar.com/news/marketwatch/20270101113/oil-prices-climb-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran)
+- **Morningstar** · Company update: [Preview — Barron's Provided by Dow Jones 2 Jan 2027, 02:45:00](https://www.morningstar.com/news/dow-jones/202701011063/preview-barrons)
+- **Quartr** · Funding: [Argo Blockchain: More BTC mined, narrower losses, but liquidity remains reliant on Growler funding](https://news.google.com/rss/articles/CBMiigJBVV95cUxOeksxY0RxbXczZ3NNRnk5N0ZzRmhTZFlQeTRGUmJoaDlLUVM2eHM3cUtLUDVpUzlxTjJEYmJkWTVCNTdlMU11d2NsR29lV21vcWxvckUzSzFlNS1PLXNqMXhtWE5IbnlXRFBoZmd2UDNqN1dSQmNoSWVWbWdYMWV0cGI5UDNLUmFkUFl3M3RJQk41VU5YejV6a0tuSDlXN3QwaXJPTmFjQ0w3SHd0ZE5qdXJuZDNMWm5WR3FNaURydDFtTUl0UEhqZG1DM1ZpTWRBaXNMNlJZSzVIQWFmRkdrdW0tYVhSaHZvSmVNZEZwbXRFQ3hWQ0s1Nzl5aFU4YkN0LU9fRWZFa0FBQQ?oc=5)
 
-## Fraud / Financial Crime
+## Identity / KYC
 
-### Fraud prevention / financial crime / crypto AML
+### Identity verification / KYB
 
-- **Elliptic** · Regulatory: [Elliptic Labs renews license agreement with existing Top-5 global smartphone manufacturer for 2027](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLTMwTDEwSXN4QzhwQmZTYUNpS0ZBek9oTGN3REtaLTkzU0Ryamk1ODVIWFA0WkJIX0JOR0hBclVBM0FlM3dEdGh2ZHFPVHdLWVZDZ3BpclUxWmpwWHRlMWZ0TnJVbkxaUFUtVkhwZXJEclVKV01rTmdqVlcwckhUazJmQjBURWhrS2ZhaTM2OVNLZjJsdTU0UnRIUkVBYm5kdjRnZ1BvZE1Rd1NhSXE4cVBBeFNtRUJaNjZIbFg3emg5aWQwLU9uWjZTUGl3YkZ1WVNoZ2pROGp6QnRRcTZDZjlyellXcElpVVZXZFAwZVNwa0JySXU4?oc=5)
+- **AU10TIX** · Company update: [Interactive Brokers Data Breach: AU10TIX Notice](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXg1UTFmSXYwRlRqM1loQ3czbGhlWUJXeGQ4UUFobjNiUzBCTnN2LWZBM3BGZDdHR0hwZl94Z19WNUxNY2o3QktFV3RxbDZ3bXBTMU50NXljUTV2em5TNUZQd0hfNE5TWVI4N1NUX1BuT19PUjFKNlRRTEJNdV9KR1hLYXlrc3hySWhPME9GbV9FczlUd1BPdGZXb08?oc=5)
 
-## InsurTech
+## Indian Fintech
 
-### Digital insurance / underwriting / distribution
+### India payments / banking / fintech
 
-- **Root** · Expansion: [Root Cause Dental Group Offers Paediatric Airway Orthodontics in London, Ontario Alongside Non-Surgical Adult Expansion and Angel Aligner Care](https://news.google.com/rss/articles/CBMisAJBVV95cUxNemt6UHRBZW9XbHA0LUZSd2dZMTRTc01iWHItMTRLVmh2MldKOWN2eWN0WUpTYlZjUW85Z0ZVRUNBQU1YUzc4aldJUjFLQWJvTko4emdyaDQwSW1KSHNtekFZaTg1dHA4cWY0UV9UUmZIR0ZoY0lBb0Y2cGg3X3RrZWNtY0UySXUzcDJhd0hfU005X3dwQU1pZkNDTGQzdzVxSE9jODdQNkgtZzMxTnJrMlhmMmhzQ0JNWkl2QnQwUXdVX2gydmxLazVBS3gtUmNYWkZEZE43SzQxSjhkM1JYQ2VpNEI3MjAyS3hJZzhhVUx2VXJTVklXdFRlaENIVWZTQVpNOEtTNTN5ZG4wMmdEOEQ3Z2RkZHA4aGRQVWQ3cENNNjhPUFlfeWsxRlFldGZG?oc=5)
-
-## Insurance Distribution / Comparison
-
-### Insurance marketplaces / comparison / embedded insurance
-
-- **Gabi** · Product release: [Gabi Uccello Launches Build with AI Kit in English](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjM3dk1hWnZlNldfMTg1b1NTTEpCTkI4SmMzdHBsa3I3YVRvazVKZVNlSk5oUGZzZnliWGxkNTNzUHU5cXJvSzYybl9BYkhIemRnX3VFRGdLZkk0SFBVWFR2emJ3RFlKbDU4QUN1TC1kcHFVenhIcGhQaUNlSmQtWkVLcDZmTjJrdVFacWFQUW1pdTczSi1YYlotQ1BRMkx1ZDRKN2hzeVNaQXNQbEE?oc=5)
+- **Fi** · Company update: [Power and Wi-Fi outages hit Westwood amid El Niño storms](https://news.google.com/rss/articles/CBMilAFBVV95cUxOakJQVFpyNjUzekFSRkVpd3NUcWQ2QzQ4aDF4S3NXbms2VlllZXhvTUNNaXNDSXJ6RWo1blhjUkRDOEo2andrNzFIVVZtcndweXFGOHMyX1JJU1VlM1VERHl0elFhT2hOQ1BMa1lWTGtfQXkxcEhSM2tPLWt5VDhkY3B0VVRKYzE2MDIzZXk0UHlIWUhC?oc=5)
 
 ## Investment / Brokerage
 
 ### Retail & institutional brokerage
 
-- **Kraken** · Product release: [Kraken Bond Launches Pond Foam Sealant for Cold Weather Use](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVHNUOEtXcVRrN2tvYUZmSjh4cjFGZDZjV3B3bUIwTXZodUMydldWSWZPTkN2MkJYcl92X0dQVDJqYkxUWTNSVEk2NHQ4b0JBSS1kdGlOZXNLUkp5Ri1vOG54NGdMTU1SX0Z6b2VldG9aQ2hFMGJ2MkVFX19IWi1oenEyeDk1ZmhkYVAtSnF1NEhHNXlUN2JRZzRHdjNmMDBocHJ3a3hRQnNqZFNrV1NsRjZ3?oc=5)
+- **Gemini** · Regulatory: [Google Breached on Christmas Eve: Code for Two Gemini 4 Models Stolen, Whether Weights Leaked Remains a Mystery](https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Vm5CanZyZ0tVck03MFNYeTB0NXNpNlRVbGdqZFdmaHpicTNtVG5sZU1jUE1Hc3NFeWtJcEUzSGxjV2ZXcmNkNHRQUnFqRHB4dmNCOUpBQzl4Y3dQZHZyY0tNazljWmpfRWVpZ2pNV2N1SE5JdEE?oc=5)
+- **Groww** · Expansion: [BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khe](https://news.google.com/rss/articles/CBMijAJBVV95cUxONkNBenIycnB3NFVSUEYzSDlkVldweFVrS294US15ZFVKaUE5ekNvWlJqSldkOWZjbnU3ZEh6ZEJxTzVPSzcwYmZJV3A4SS1pUTNKZi1tRFFxVDFlajF0WDFNSWJFaGN0cHVsMnB4eEJySVQ1aExQNUdOY3hWdGw5MGVhaEoyVWNlcmRodExkZ2xqVTFjTGRSQUs5d01uZ0hQV2xDclBWX3BXVlNVejNaLWUyQW5nc2FHaC1tNGVFSUkwd2Y4a2QyaDYzLUI3M3E4NUdBam1POHRXS1pnT3U2aWtpeUxaWlduSzVPcWEtOHFaTnlFMUhsRnd3NU5PbHVLV0lGQS1Fa1o1UGx30gGSAkFVX3lxTE1ZdnQ5Y3RnYWlJQmtwaC0ycWZXQkF2bUxPbnJSWFp0eVB0SXN0VDNnaXRvUWZMWVRKclFFRjNKTVY3dG1OYkM4RlBmSlNkUmEtLUNyVDd2OGNLbHFVdTdtbVktVHpLeVdmOVZkai1LRmVqTGljNV83Wi1jZXFneDI2N3M0UEJCdFNaZ1ZDNVYwRlNVWnhYazQ0Yy1iQnkwX3JyTG1vTUtyN2k5SHZQZjBEYjlMeGVWWW1ITXlYWTM4YU9JbGJhdFFvb0RHLUQtZXV6ZDh0blhFckhmNzc5bkdNTXBpNjJrS1Y4QkRZLVdiUWw1WHRUQTVMajRPQktveVZMYWctZm5QVFA2NUlyTlIyTXc?oc=5)
+- **Stake** · M&A: [Colorado Rockies news: Former Rockies player files lawsuit related to sale of team minority stake](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTFdEV1E1clpNcmxxLTBKVXhIUDRXR2dyZEtQSFk0LTN6a0tNRDQxaV9Pa295R0VxbldzYW9OcXE5TjFlVmZsc1FmMkwyN1U4Z2pLcE1vdmZzYU9ESFRta2ktVmRCOEJ1TzJFYW1RT1pMd29GQTlDdGI0S3ZNMjVMWkRDUDV1YVU1ZDRfRGdJRTVfdTVpcjRtT01XQTZySWNLcE1jOHM0TlpUWHA1NEE0UDFfM1dqSWFaR0lQSjFEdFEyUFM4VXN2bTVHUlBoRUhlU0JNaTl0R0Fha202?oc=5)
+- **Stake** · M&A: [Weekly Recap: AAR completes MRO Holdings stake acquisition and files resale registration](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVEyeUV5aUFBNElVY3ZXLWU0eC1XSzhpT2RhbEZIU0lKNFV6eHFnSjBUR3FQZ3M4UlhZVDF5SlF5cG1yb0tfZWdnZXVOWk1PZ2dTRlRMd3JwV2Q2aThSend6eUl0d2QxMWIxMjRXQU1McTQzel9sNnU5V0RNWGJETVRVWW1tTGtLbzVlbHE5bjJpQmY2WHdTSHRzT2RHU0pMalRLcVpzajhGYkUxN1VXX1FvWWhkYmJrR2NRZXpoUUROT2NfSEFBbmIxd29BcVYydzZxX01TdVpNN19pbjhmZW5wMA?oc=5)
 
 ## Lending & Credit
 
 ### Digital lending / SME & consumer credit
 
-- **Upgrade** · Company update: [A fine upgrade for CR](https://news.google.com/rss/articles/CBMic0FVX3lxTE5fdm56cU9VM2NiYzZCbEZvcTRFeTA3NGI4NUs0V3RJUnJvQm9mMlBnamE1dXZfRHVsRFBZV0lqUHY2VTBLTndTeUpIdi1YYnNhZlpmcWRPckR3VUk3dEoxckVEY1R2QzZfRUMyR0hHMGpyR2s?oc=5)
-- **Upgrade** · Funding: [Whanganui’s Fordell Community Pool upgrade project gets Christmas funding boost](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXhKM18xeUVYRUxHQjg5X1pjV0ZoWTlSczViZ1BGMUtxZWthbGc0REpQNUwwc3VEQ3JsazBnd19QVkhSa2RBOUpIc0JwSnQyMU5IZ2NqNkZVMkV0ZGhiendWamdiN0NCOGJVVEhiTDdlcFg1Q2FWeG1jN2QzSmRGWVpQNDU3a3lneWMzY3hzWlZnekNBdi1zS0hVa2ZmLWRNTFJwVGlKc0R2cFFDV1FaUmlaMS13QUtnLXJzZTEzQ3dFOXM4bnd5eTNxTmxudW9TSlBUV09sS3JxcFlGdG55ajFDWDZjZU14S0p0QVd4VQ?oc=5)
+- **Branch** · Product release: [Cathay United Bank Ho Chi Minh City Branch Launches Year-End Campaign to Promote Digital Financial Services](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVTZNUEVqcnlwRllqTm5QYnJwdktQcngtYVlDS0ljekVkWHgxVTZMQVNDbjRUaGptU21qVkVUR1VwSFRGMDVvXzEtal9tdkUyOG52RWt2S1BGMGVjVVdjU0lhRS1EdFA3MWo2MFJHN29kdjBGNDYyQ0Zab25FdGJQQ1dJbWprZU5KZzZCVzZaZTRQaVdwck1zVUdNVGNBTVJsY2RVZUFSVWpBeEx1SURnelA4RW0zSTllR3kyOERzenVQRmYyQUhBMUM5VXN5ZVRDRjFnVlEzN3Z3RExHMXfSAeMBQVVfeXFMT3JfWU5Fekw0ZHkzUW8zYWdRWmlJWG5fbVNjeDRGcjJMajUzeTJPN1pveHRQc2RmQU5fSExERnd4UVNCa2g1SkZPek1OdlVMQzA3S0FnVTFXNWNRc1RPTEJ2bm5hMkpZMjdsTjJPTFliSllFSksydXRrR2tvUFVXOS1zNVBhMGs3Rmo0TVZ4azUwUU53RUJLdlFuZXZoNmZBb0IySEE1LU5yczdwWnR0NmJxVXJjWVFwRlFJWk1iN2pnTFVtYlFLcS0xQVp0OGdnTFpoUE82dC14R3Qxczd4RHNCQlE?oc=5)
+
+## Open Banking / Open Finance
+
+### Open banking APIs / account data
+
+- **MX** · Expansion: [Malaysia’s Little Caliphs Signs Deal for Saudi Preschool Expansion](https://news.google.com/rss/articles/CBMikgFBVV95cUxORE9sQWxyTGJIRUptb2lMd1dWWXdaOEU0cUJsdzFNZHRUbndNUnhGeXVjbzg1SDFMV3c1SjV1THN2bUNYcU1wYkowUkdiSk9JSy11NS1tb2NObkM0TXpTSE5JaFJNaEt4MnJHTVVOZVhCMTF2dWI0d1N2WFFkNFU0d2Vrc0NBb3BjRU9GV0EwZFpUZw?oc=5)
+- **MX** · Funding: [Western Kazakhstan to Launch 20 Major Investment Projects in 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLdlVHVGttaHh6cXB2dGdHWk40OG1vQUZfWWZtWERLd0xZem1vX1p0WnBMd1RYRzZRNzNLN2tGMkFHLUFaSHhjR1lCSEx4TWhzVG1nVkUtRXhpdURvYVcxTHdEUk16YWw0VlI2ZmhpYldDelEzQWc?oc=5)
 
 ## SME Banking / Business Finance
 
 ### SME banking / business finance / vertical banking
 
-- **Relay** · Product release: [Relay Q Launches at $150 as a Push-to-Talk Voice Remote for AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFlxb2V5eFNBMGFKOUR2eTVvcG14NFEwVDNqNHVNb1pNdHFYWlpjbVM3SW1McWY5MnE5ZW5ZTmJQSHNUYUdhZTdJcTlKcFluQ05DSm56OWpBcGxaSkN3cmIyZDZOSS1CSjdqTDRnaW1PaEFZWEhCd1lMMVl2bktPblR2TVMydno0NmRwUVYtWVJSMWxGekdFcGdpbw?oc=5)
+- **Novo** · Company update: [Novo Nordisk’s 2027 launches and trial results could support a recovery after its stock fell about 22% in 2026.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOVZsZUdEaTZtMmRCdDF4ZU5yLTIxS0JvZ2hNLW9ReEN6U0NkMHRiYV9SRkJtZFJrWFloa1VmYk1WUDlmajA1dUtVMFh6XzZfcEdBM1p2RmdrYlpJRTFUU0J6dnFvOWRmSEV0dXpwX3dsOHBlVHZqS3BROTVVMGgxTi1iMmtPXzZrb1o3dm1kUG9Nazg?oc=5)
+- **Relay** · Company update: [Relay bridge hack takes $10.9M from deposit contract and solver wallet](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1SNlhuOE5KZmkzNDNmaXFUWHpLSkFaQkU3a3hOWUdRRTFSWmVsWU1PQzZkQ09PR0hFN1M5ZlowSUFsTXRvMVZ5RlVSNHpBMjdFZm1DU1MwNGhQVlVad3dWaXJtSUVYQ2tXR1ZtLVdjZEtCYUJCcTBBZjZpbHNzWUZUVENTTjJxTDU5bGxVSm8wQ3Mwb2NpN1kyTnJicVpxblE?oc=5)
 
 ## Tax Payments / Government Financial Infrastructure
 
 ### Tax / e-invoicing / government digital infrastructure
 
-- **Basware** · Company update: [Bemove (via Basware): a Figaro group subsidiary affected by a cyberattack](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMW5jaW5xb2lrdUVkN1RIRG0xWnBqelFVc0wydU53bFRQT1FWeHFJTzJJb3BsbmJSbVBXUjR4QVAxRzBxVFBNTkFRdzREanVNcG5xbVFQWFlpektEekppR19USHNBUldKSnQzNkFELXB3MmpuY0NnanZZMHZBZw?oc=5)
+- **Basware** · Company update: [Basware breach exposed suppliers’ bank details and disrupted payments](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Nd3Z4U2otUDFGYzhVbVZMak8zcWhvbVEtQWR4bVZoWVowUDlNMUx1OWlkV0dWVzZ2TDMzLU42SWtpNjlsUFU4eFFScVM3YzNPN3FuUFNJb2dTcHhhd3VOalM3NzhaekM5WW43RTgzWGFWYUdOTTJxNTFn?oc=5)
